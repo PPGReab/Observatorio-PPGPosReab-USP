@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  20 JUN 2026 12:46
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  13 DEC 2026 16:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -820,190 +820,203 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
 
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/xltabular/xltabular.sty
+Package: xltabular 2025/02/28 v0.2i `xltabular' package (hv,RN)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen260
+\TX@old@table=\dimen261
+\TX@old@col=\dimen262
+\TX@target=\dimen263
+\TX@delta=\dimen264
+\TX@cols=\count344
+\TX@ftn=\toks31
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/ltablex/ltablex.sty
+Package: ltablex 2014/08/13 v1.1 Modified tabularx
 )) (/usr/local/texlive/2025/texmf-dist/tex/latex/tabularray/tabularray.sty
 Package: tabularray 2025-11-27 v2025C Typeset tabulars and arrays with LaTeX3
 (/usr/local/texlive/2025/texmf-dist/tex/latex/ninecolors/ninecolors.sty
 Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
 )
-\g__tblr_nohyper_int=\count344
-\l__tblr_a_int=\count345
-\l__tblr_c_int=\count346
-\l__tblr_r_int=\count347
-\l__tblr_d_dim=\dimen260
-\l__tblr_h_dim=\dimen261
-\l__tblr_o_dim=\dimen262
-\l__tblr_p_dim=\dimen263
-\l__tblr_q_dim=\dimen264
-\l__tblr_r_dim=\dimen265
-\l__tblr_s_dim=\dimen266
-\l__tblr_t_dim=\dimen267
-\l__tblr_v_dim=\dimen268
-\l__tblr_w_dim=\dimen269
+\g__tblr_nohyper_int=\count345
+\l__tblr_a_int=\count346
+\l__tblr_c_int=\count347
+\l__tblr_r_int=\count348
+\l__tblr_d_dim=\dimen265
+\l__tblr_h_dim=\dimen266
+\l__tblr_o_dim=\dimen267
+\l__tblr_p_dim=\dimen268
+\l__tblr_q_dim=\dimen269
+\l__tblr_r_dim=\dimen270
+\l__tblr_s_dim=\dimen271
+\l__tblr_t_dim=\dimen272
+\l__tblr_v_dim=\dimen273
+\l__tblr_w_dim=\dimen274
 \l__tblr_a_box=\box112
 \l__tblr_b_box=\box113
 \l__tblr_c_box=\box114
 \l__tblr_d_box=\box115
-\c@tblrcount=\count348
-\c@colnum=\count349
-\c@rowcount=\count350
-\c@colcount=\count351
-\abovesep=\dimen270
-\belowsep=\dimen271
-\leftsep=\dimen272
-\rightsep=\dimen273
-\gTblrLevelInt=\count352
-\g__tblr_data_row_key_count_int=\count353
-\g__tblr_data_column_key_count_int=\count354
-\g__tblr_data_cell_key_count_int=\count355
-\g__tblr_array_int=\count356
-\l__tblr_key_count_int=\count357
-\l__tblr_key_quotient_int=\count358
-\l__tblr_key_quotient_two_int=\count359
-\l__tblr_key_remainder_int=\count360
-\g__tblr_data_str_value_count_int=\count361
-\lTblrChildTotalInt=\count362
-\lTblrChildHtotalInt=\count363
-\lTblrChildVtotalInt=\count364
-\l__child_diff_h_int=\count365
-\l__child_diff_v_int=\count366
-\l__child_sign_h_int=\count367
-\l__child_sign_v_int=\count368
-\l__child_step_int=\count369
-\lTblrDefaultHruleWidthDim=\dimen274
-\lTblrDefaultVruleWidthDim=\dimen275
-\l__tblr_split_balance_int=\count370
-\l__tblr_strut_dp_dim=\dimen276
-\l__tblr_strut_ht_dim=\dimen277
-\g__tblr_cell_wd_dim=\dimen278
-\g__tblr_cell_ht_dim=\dimen279
-\g__tblr_cell_head_dim=\dimen280
-\g__tblr_cell_foot_dim=\dimen281
+\c@tblrcount=\count349
+\c@colnum=\count350
+\c@rowcount=\count351
+\c@colcount=\count352
+\abovesep=\dimen275
+\belowsep=\dimen276
+\leftsep=\dimen277
+\rightsep=\dimen278
+\gTblrLevelInt=\count353
+\g__tblr_data_row_key_count_int=\count354
+\g__tblr_data_column_key_count_int=\count355
+\g__tblr_data_cell_key_count_int=\count356
+\g__tblr_array_int=\count357
+\l__tblr_key_count_int=\count358
+\l__tblr_key_quotient_int=\count359
+\l__tblr_key_quotient_two_int=\count360
+\l__tblr_key_remainder_int=\count361
+\g__tblr_data_str_value_count_int=\count362
+\lTblrChildTotalInt=\count363
+\lTblrChildHtotalInt=\count364
+\lTblrChildVtotalInt=\count365
+\l__child_diff_h_int=\count366
+\l__child_diff_v_int=\count367
+\l__child_sign_h_int=\count368
+\l__child_sign_v_int=\count369
+\l__child_step_int=\count370
+\lTblrDefaultHruleWidthDim=\dimen279
+\lTblrDefaultVruleWidthDim=\dimen280
+\l__tblr_split_balance_int=\count371
+\l__tblr_strut_dp_dim=\dimen281
+\l__tblr_strut_ht_dim=\dimen282
+\g__tblr_cell_wd_dim=\dimen283
+\g__tblr_cell_ht_dim=\dimen284
+\g__tblr_cell_head_dim=\dimen285
+\g__tblr_cell_foot_dim=\dimen286
 \l__tblr_measured_cell_box=\box116
 \g__tblr_last_box=\box117
 \l__tblr_temp_box=\box118
-\l__tblr_column_target_dim=\dimen282
-\l__tblr_hfuzz_dim=\dimen283
+\l__tblr_column_target_dim=\dimen287
+\l__tblr_hfuzz_dim=\dimen288
 \l__tblr_caption_box=\box119
 \l__tblr_caption_left_box=\box120
-\lTblrRowHeadInt=\count371
-\lTblrRowFootInt=\count372
+\lTblrRowHeadInt=\count372
+\lTblrRowFootInt=\count373
 \l__tblr_row_head_box=\box121
 \l__tblr_row_foot_box=\box122
-\l__tblr_row_head_foot_dim=\dimen284
-\lTblrTableWidthDim=\dimen285
+\l__tblr_row_head_foot_dim=\dimen289
+\lTblrTableWidthDim=\dimen290
 \l__tblr_table_firsthead_box=\box123
 \l__tblr_table_middlehead_box=\box124
 \l__tblr_table_lasthead_box=\box125
 \l__tblr_table_firstfoot_box=\box126
 \l__tblr_table_middlefoot_box=\box127
 \l__tblr_table_lastfoot_box=\box128
-\l__tblr_remain_height_dim=\dimen286
-\l__tblr_next_rows_dim=\dimen287
-\l__tblr_page_overfill_dim=\dimen288
-\l__tblr_long_from_int=\count373
-\l__tblr_long_to_int=\count374
-\l__tblr_curr_i_int=\count375
-\l__tblr_prev_i_int=\count376
-\lTblrTablePageInt=\count377
+\l__tblr_remain_height_dim=\dimen291
+\l__tblr_next_rows_dim=\dimen292
+\l__tblr_page_overfill_dim=\dimen293
+\l__tblr_long_from_int=\count374
+\l__tblr_long_to_int=\count375
+\l__tblr_curr_i_int=\count376
+\l__tblr_prev_i_int=\count377
+\lTblrTablePageInt=\count378
 \l__tblr_table_head_box=\box129
 \l__tblr_table_foot_box=\box130
-\l__tblr_table_head_foot_dim=\dimen289
-\l__tblr_table_head_body_foot_dim=\dimen290
+\l__tblr_table_head_foot_dim=\dimen294
+\l__tblr_table_head_body_foot_dim=\dimen295
 \l__tblr_table_box=\box131
-\lTblrRowFirstInt=\count378
-\lTblrRowLastInt=\count379
-\l__tblr_cover_box_a_dim=\dimen291
-\l__tblr_cover_box_b_dim=\dimen292
+\lTblrRowFirstInt=\count379
+\lTblrRowLastInt=\count380
+\l__tblr_cover_box_a_dim=\dimen296
+\l__tblr_cover_box_b_dim=\dimen297
 \l__tblr_table_hlines_box=\box132
 \l__tblr_hline_box=\box133
 \l__tblr_row_box=\box134
-\l__tblr_col_o_wd_dim=\dimen293
-\l__tblr_col_b_wd_dim=\dimen294
-\l__tblr_hline_leftskip_dim=\dimen295
-\l__tblr_hline_rightskip_dim=\dimen296
-\l__tblr_row_ht_dim=\dimen297
-\l__tblr_row_dp_dim=\dimen298
-\l__tblr_row_abovesep_dim=\dimen299
-\l__tblr_row_belowsep_dim=\dimen300
+\l__tblr_col_o_wd_dim=\dimen298
+\l__tblr_col_b_wd_dim=\dimen299
+\l__tblr_hline_leftskip_dim=\dimen300
+\l__tblr_hline_rightskip_dim=\dimen301
+\l__tblr_row_ht_dim=\dimen302
+\l__tblr_row_dp_dim=\dimen303
+\l__tblr_row_abovesep_dim=\dimen304
+\l__tblr_row_belowsep_dim=\dimen305
 \l__tblr_row_vlines_box=\box135
 \l__tblr_vline_box=\box136
 \l__tblr_cell_box=\box137
-\l__tblr_row_upper_dim=\dimen301
-\l__tblr_row_lower_dim=\dimen302
-\l__tblr_row_vpace_dim=\dimen303
-\l__tblr_vline_aboveskip_dim=\dimen304
-\l__tblr_vline_belowskip_dim=\dimen305
-\lTblrCellRowSpanInt=\count380
-\lTblrCellColSpanInt=\count381
-\l__tblr_cell_wd_dim=\dimen306
-\l__tblr_cell_ht_dim=\dimen307
-\lTblrCellAboveBorderWidthDim=\dimen308
-\lTblrCellBelowBorderWidthDim=\dimen309
-\lTblrCellLeftBorderWidthDim=\dimen310
-\lTblrCellRightBorderWidthDim=\dimen311
+\l__tblr_row_upper_dim=\dimen306
+\l__tblr_row_lower_dim=\dimen307
+\l__tblr_row_vpace_dim=\dimen308
+\l__tblr_vline_aboveskip_dim=\dimen309
+\l__tblr_vline_belowskip_dim=\dimen310
+\lTblrCellRowSpanInt=\count381
+\lTblrCellColSpanInt=\count382
+\l__tblr_cell_wd_dim=\dimen311
+\l__tblr_cell_ht_dim=\dimen312
+\lTblrCellAboveBorderWidthDim=\dimen313
+\lTblrCellBelowBorderWidthDim=\dimen314
+\lTblrCellLeftBorderWidthDim=\dimen315
+\lTblrCellRightBorderWidthDim=\dimen316
 \l__tblr_diag_box=\box138
-\l__tblr_cell_inner_wd_dim=\dimen312
-\l__tblr_cell_inner_dp_dim=\dimen313
-\l__tblr_cell_hanchor_dim=\dimen314
-\l__tblr_last_cell_table_ht_dim=\dimen315
-\l__tblr_last_cell_table_dp_dim=\dimen316
-\l__tblr_last_vline_wd_dim=\dimen317
+\l__tblr_cell_inner_wd_dim=\dimen317
+\l__tblr_cell_inner_dp_dim=\dimen318
+\l__tblr_cell_hanchor_dim=\dimen319
+\l__tblr_last_cell_table_ht_dim=\dimen320
+\l__tblr_last_cell_table_dp_dim=\dimen321
+\l__tblr_last_vline_wd_dim=\dimen322
 \l__tblr_tikz_node_box=\box139
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count382
-\float@exts=\toks31
+\c@float@type=\count383
+\float@exts=\toks32
 \float@box=\box140
-\@float@everytoks=\toks32
+\@float@everytoks=\toks33
 \@floatcapt=\box141
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/rotating.sty
 Package: rotating 2025/01/14 v2.16e rotated objects in LaTeX
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
-\c@r@tfl@t=\count383
+\c@r@tfl@t=\count384
 \rotFPtop=\skip69
 \rotFPbot=\skip70
 \rot@float@box=\box142
-\rot@mess@toks=\toks33
+\rot@mess@toks=\toks34
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/ulem/ulem.sty
 \UL@box=\box143
 \UL@hyphenbox=\box144
 \UL@skip=\skip71
-\UL@hook=\toks34
-\UL@height=\dimen318
-\UL@pe=\count384
-\UL@pixel=\dimen319
+\UL@hook=\toks35
+\UL@height=\dimen323
+\UL@pe=\count385
+\UL@pixel=\dimen324
 \ULC@box=\box145
 Package: ulem 2019/11/18
-\ULdepth=\dimen320
+\ULdepth=\dimen325
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/tabu/tabu.sty
 Package: tabu 2019/01/11 v2.9 - flexible LaTeX tabulars (FC+tabu-fixed)
 (/usr/local/texlive/2025/texmf-dist/tex/latex/varwidth/varwidth.sty
 Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
 \@vwid@box=\box146
-\sift@deathcycles=\count385
-\@vwid@loff=\dimen321
-\@vwid@roff=\dimen322
+\sift@deathcycles=\count386
+\@vwid@loff=\dimen326
+\@vwid@roff=\dimen327
 )
 ==> First Aid for varwidth.sty applied!
-\c@taburow=\count386
-\tabu@nbcols=\count387
-\tabu@cnt=\count388
-\tabu@Xcol=\count389
-\tabu@alloc=\count390
-\tabu@nested=\count391
-\tabu@target=\dimen323
-\tabu@spreadtarget=\dimen324
-\tabu@naturalX=\dimen325
-\tabucolX=\dimen326
-\tabu@Xsum=\dimen327
-\extrarowdepth=\dimen328
-\abovetabulinesep=\dimen329
-\belowtabulinesep=\dimen330
-\tabustrutrule=\dimen331
-\tabu@thebody=\toks35
-\tabu@footnotes=\toks36
+\c@taburow=\count387
+\tabu@nbcols=\count388
+\tabu@cnt=\count389
+\tabu@Xcol=\count390
+\tabu@alloc=\count391
+\tabu@nested=\count392
+\tabu@target=\dimen328
+\tabu@spreadtarget=\dimen329
+\tabu@naturalX=\dimen330
+\tabucolX=\dimen331
+\tabu@Xsum=\dimen332
+\extrarowdepth=\dimen333
+\abovetabulinesep=\dimen334
+\belowtabulinesep=\dimen335
+\tabustrutrule=\dimen336
+\tabu@thebody=\toks36
+\tabu@footnotes=\toks37
 \tabu@box=\box147
 \tabu@arstrutbox=\box148
 \tabu@hleads=\box149
@@ -1025,21 +1038,10 @@ Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 \TPTL@width=\skip73
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/makecell/makecell.sty
 Package: makecell 2009/08/03 V0.1e Managing of Tab Column Heads and Cells
-\rotheadsize=\dimen332
-\c@nlinenum=\count392
-\TeXr@lab=\toks37
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/ltablex/ltablex.sty
-Package: ltablex 2014/08/13 v1.1 Modified tabularx
-(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
-Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
-\TX@col@width=\dimen333
-\TX@old@table=\dimen334
-\TX@old@col=\dimen335
-\TX@target=\dimen336
-\TX@delta=\dimen337
-\TX@cols=\count393
-\TX@ftn=\toks38
-)) (/usr/local/texlive/2025/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+\rotheadsize=\dimen337
+\c@nlinenum=\count393
+\TeXr@lab=\toks38
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
 Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/pdfpages/pdfpages.sty
 Package: pdfpages 2025/07/23 v0.6g Insert pages of external PDF documents (AM)
@@ -1609,26 +1611,26 @@ LaTeX Warning: Label `tab:turmas' multiply defined.
 )
 \openout1 = `autoavaliacao-2013-2016.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -1664,19 +1666,19 @@ LaTeX Font Info:    ... okay on input line 195.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/lmr/m/n --> TU/lmr/m/n on input line 195.
+(Font)                  OT1/lmr/m/n --> TU/lmr/m/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/lmr/m/it --> TU/lmr/m/it on input line 195.
+(Font)                  OT1/lmr/m/it --> TU/lmr/m/it on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/lmr/bx/n --> TU/lmr/bx/n on input line 195.
+(Font)                  OT1/lmr/bx/n --> TU/lmr/bx/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 195.
+(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/lmss/bx/n --> TU/lmss/bx/n on input line 195.
+(Font)                  OT1/lmss/bx/n --> TU/lmss/bx/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/lmtt/m/n --> TU/lmtt/m/n on input line 195.
+(Font)                  OT1/lmtt/m/n --> TU/lmtt/m/n on input line 200.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/lmtt/m/n --> TU/lmtt/bx/n on input line 195.
+(Font)                  OT1/lmtt/m/n --> TU/lmtt/bx/n on input line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1707,7 +1709,7 @@ pt=math;language=dflt;"
 pt=math;language=dflt;"
 
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(0)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 195.
+(Font)              scaled to size 10.0pt on input line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1750,18 +1752,18 @@ ath.otf]/OT:script=math;language=dflt;+ssty=1;"
 pt=math;language=dflt;"
 
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 195.
+(Font)              scaled to size 10.0pt on input line 200.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 195.
+(Font)              `operators' in the math version `normal' on input line 200.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/lmr/m/n --> TU/latinmodern-math.otf(1)/m/n on input
- line 195.
+ line 200.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 195.
+(Font)              `operators' in the math version `bold' on input line 200.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/lmr/bx/n --> TU/latinmodern-math.otf(1)/b/n on inpu
-t line 195.
+t line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1835,15 +1837,15 @@ ript=math;language=dflt;"<6-8.5>s*[1.000096459334209]"[latinmodern-math.otf]/OT
 t=math;language=dflt;"
 
 LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
-(Font)              `symbols' in the math version `normal' on input line 195.
+(Font)              `symbols' in the math version `normal' on input line 200.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
 (Font)                  OMS/lmsy/m/n --> TU/latinmodern-math.otf(2)/m/n on inpu
-t line 195.
+t line 200.
 LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
-(Font)              `symbols' in the math version `bold' on input line 195.
+(Font)              `symbols' in the math version `bold' on input line 200.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
 (Font)                  OMS/lmsy/b/n --> TU/latinmodern-math.otf(2)/b/n on inpu
-t line 195.
+t line 200.
 
 Package fontspec Info: 
 (fontspec)             latinmodern-math scale = 0.9999964596882403.
@@ -1911,27 +1913,27 @@ ath.otf]/OT:script=math;language=dflt;+ssty=1;"
 pt=math;language=dflt;"
 
 LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
-(Font)              `largesymbols' in the math version `normal' on input line 1
-95.
+(Font)              `largesymbols' in the math version `normal' on input line 2
+00.
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
 (Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/m/n on inpu
-t line 195.
+t line 200.
 LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
-(Font)              `largesymbols' in the math version `bold' on input line 195
+(Font)              `largesymbols' in the math version `bold' on input line 200
 .
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 (Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/b/n on inpu
-t line 195.
+t line 200.
 Package microtype Info: Patching varwidth to enable character protrusion.
 \MT@vwid@leftmargin=\dimen408
 \MT@vwid@rightmargin=\dimen409
-LaTeX Info: Redefining \microtypecontext on input line 195.
-Package microtype Info: Applying patch `item' on input line 195.
-Package microtype Info: Applying patch `toc' on input line 195.
-Package microtype Info: Applying patch `eqnum' on input line 195.
-Package microtype Info: Applying patch `footnote' on input line 195.
-Package microtype Info: Applying patch `verbatim' on input line 195.
-LaTeX Info: Redefining \microtypesetup on input line 195.
+LaTeX Info: Redefining \microtypecontext on input line 200.
+Package microtype Info: Applying patch `item' on input line 200.
+Package microtype Info: Applying patch `toc' on input line 200.
+Package microtype Info: Applying patch `eqnum' on input line 200.
+Package microtype Info: Applying patch `footnote' on input line 200.
+Package microtype Info: Applying patch `verbatim' on input line 200.
+LaTeX Info: Redefining \microtypesetup on input line 200.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using protrusion set `basicmath'.
 Package microtype Info: No adjustment of tracking.
@@ -1942,7 +1944,7 @@ Package microtype Info: No adjustment of kerning.
 File: mt-LatinModernRoman.cfg 2026/02/26 v1.2 microtype config. file: Latin Mod
 ern Roman (RS)
 )
-Package hyperref Info: Link coloring OFF on input line 195.
+Package hyperref Info: Link coloring OFF on input line 200.
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations-basic-d
 ictionary-brazil.trsl
@@ -1950,7 +1952,7 @@ File: translations-basic-dictionary-brazil.trsl (brazil translation file `trans
 lations-basic-dictionary')
 )
 Package translations Info: loading dictionary `translations-basic-dictionary' f
-or `brazil'. on input line 195.
+or `brazil'. on input line 200.
 File: PPG/Images/Cover-1.pdf Graphic file (type pdf)
 <use PPG/Images/Cover-1.pdf>
 File: PPG/Images/Cover-1.pdf Graphic file (type pdf)
@@ -2024,2684 +2026,2769 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 
 
 ] [2]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 290--290
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 295--295
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 290--290
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 295--295
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 290--290
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 295--295
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 290--290
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 295--295
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 280--291
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 295--295
+[][][][][][] 
  []
 
 [3]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 318--318
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 323--323
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 318--318
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 323--323
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 318--318
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 323--323
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 318--318
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 323--323
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 300--319
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 323--323
+[][][][][][] 
  []
 
 [4]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 360--360
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 365--365
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 360--360
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 365--365
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 360--360
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 365--365
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 360--360
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 365--365
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 328--361
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 365--365
+[][][][][][] 
  []
 
 [5]
-Underfull \hbox (badness 2626) in paragraph at lines 519--519
+Underfull \hbox (badness 2626) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Na Intervenção Fonoaudioló-
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 519--519
+Underfull \hbox (badness 1400) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Auditiva Periférica
  []
 
 
-Underfull \hbox (badness 2781) in paragraph at lines 519--519
+Underfull \hbox (badness 2781) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Community of Practice: a
  []
 
 
-Underfull \hbox (badness 6675) in paragraph at lines 519--519
+Underfull \hbox (badness 6675) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Eficácia Dos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Protetores Auditivos, Utili-
  []
 
 
-Underfull \hbox (badness 2961) in paragraph at lines 519--519
+Underfull \hbox (badness 2961) in paragraph at lines 524--524
 \TU/lmr/m/n/10 zando “microphone in Real
  []
 
 
-Underfull \hbox (badness 2653) in paragraph at lines 519--519
+Underfull \hbox (badness 2653) in paragraph at lines 524--524
 \TU/lmr/m/n/10 e Portadores De Alterações
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Aprendizagem Motora Por
  []
 
 
-Underfull \hbox (badness 2753) in paragraph at lines 519--519
+Underfull \hbox (badness 2753) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Meio De Realidade Aumen-
  []
 
 
-Underfull \hbox (badness 2103) in paragraph at lines 519--519
+Underfull \hbox (badness 2103) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Inteligibilidade
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 519--519
+Underfull \hbox (badness 1521) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Efeitos Das Técnicas Vocais
  []
 
 
-Underfull \hbox (badness 2884) in paragraph at lines 519--519
+Underfull \hbox (badness 2884) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Pacientes Com Imobili-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Assistência Fisioterapêutica
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Público Geral De Grande
  []
 
 
-Underfull \hbox (badness 1430) in paragraph at lines 519--519
+Underfull \hbox (badness 1430) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Construção Da Intersetoriali-
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 519--519
+Underfull \hbox (badness 2368) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Qualidade De
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Ações
  []
 
 
-Underfull \hbox (badness 3219) in paragraph at lines 519--519
+Underfull \hbox (badness 3219) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Que Facilitem a Permanên-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cia De Trabalhadores Da
  []
 
 
-Underfull \hbox (badness 2846) in paragraph at lines 519--519
+Underfull \hbox (badness 2846) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Universidade De São Paulo
  []
 
 
-Underfull \hbox (badness 3861) in paragraph at lines 519--519
+Underfull \hbox (badness 3861) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Com Restrições Laborativas
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 519--519
+Underfull \hbox (badness 2368) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Qualidade De
  []
 
 
-Underfull \hbox (badness 1389) in paragraph at lines 519--519
+Underfull \hbox (badness 1389) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Aquisição e Desenvolvimento
  []
 
 
-Underfull \hbox (badness 1389) in paragraph at lines 519--519
+Underfull \hbox (badness 1389) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Aquisição e Desenvolvimento
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Atividade Física Adaptada
  []
 
 
-Underfull \hbox (badness 2401) in paragraph at lines 519--519
+Underfull \hbox (badness 2401) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Influência De Fatores Orga-
  []
 
 
-Underfull \hbox (badness 2318) in paragraph at lines 519--519
+Underfull \hbox (badness 2318) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Do Processamento
  []
 
 
-Underfull \hbox (badness 1014) in paragraph at lines 519--519
+Underfull \hbox (badness 1014) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Jogos Eletrônicos - Paralisia
  []
 
 
-Underfull \hbox (badness 1137) in paragraph at lines 519--519
+Underfull \hbox (badness 1137) in paragraph at lines 524--524
 \TU/lmr/m/n/10 fissional No Âmbito Da Re-
  []
 
 
-Underfull \hbox (badness 2103) in paragraph at lines 519--519
+Underfull \hbox (badness 2103) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Atuação Fonoaudiológica No
  []
 
 
-Underfull \hbox (badness 1067) in paragraph at lines 519--519
+Underfull \hbox (badness 1067) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 o Impacto Da Violência No
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização De Recém-
  []
 
 
-Underfull \hbox (badness 2875) in paragraph at lines 519--519
+Underfull \hbox (badness 2875) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação e Tratamento Do
  []
 
 
-Underfull \hbox (badness 1810) in paragraph at lines 519--519
+Underfull \hbox (badness 1810) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Teias: Terapia Ocupacional,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Teste
  []
 
 
-Underfull \hbox (badness 1360) in paragraph at lines 519--519
+Underfull \hbox (badness 1360) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Para Avaliação Do Mascara-
  []
 
 
-Underfull \hbox (badness 1960) in paragraph at lines 519--519
+Underfull \hbox (badness 1960) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização Das Articula-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Alterações Do Desenvolvi-
  []
 
 
-Underfull \hbox (badness 1092) in paragraph at lines 519--519
+Underfull \hbox (badness 1092) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento e Validação
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização Funcional
  []
 
 
-Underfull \hbox (badness 3128) in paragraph at lines 519--519
+Underfull \hbox (badness 3128) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Da Comunicação De Bebês
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Posteriormente Diagnosti-
  []
 
 
-Underfull \hbox (badness 2970) in paragraph at lines 519--519
+Underfull \hbox (badness 2970) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cados Como Portadores De
  []
 
 
-Underfull \hbox (badness 3088) in paragraph at lines 519--519
+Underfull \hbox (badness 3088) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Distúrbios Do Espectro Do
  []
 
 
-Underfull \hbox (badness 2165) in paragraph at lines 519--519
+Underfull \hbox (badness 2165) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Terapia Ocupacional, Práxis
  []
 
 
-Underfull \hbox (badness 7221) in paragraph at lines 519--519
+Underfull \hbox (badness 7221) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Reabilitação Vestibular Em
  []
 
 
-Underfull \hbox (badness 1221) in paragraph at lines 519--519
+Underfull \hbox (badness 1221) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Professores Durante a Ativi-
  []
 
 
-Underfull \hbox (badness 7186) in paragraph at lines 519--519
+Underfull \hbox (badness 7186) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Trabalhar Na Magistratura,
  []
 
 
-Underfull \hbox (badness 2573) in paragraph at lines 519--519
+Underfull \hbox (badness 2573) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Construção Da Subjetiviade,
  []
 
 
-Underfull \hbox (badness 1412) in paragraph at lines 519--519
+Underfull \hbox (badness 1412) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudo Da Função Auditiva
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 519--519
+Underfull \hbox (badness 2057) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Por Meio Dos Testes Com-
  []
 
 
-Underfull \hbox (badness 1383) in paragraph at lines 519--519
+Underfull \hbox (badness 1383) in paragraph at lines 524--524
 \TU/lmr/m/n/10 portamentais, Eletroacústicos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desempenho De Indivíduos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Com Lesão De Hemisfé-
  []
 
 
-Underfull \hbox (badness 3281) in paragraph at lines 519--519
+Underfull \hbox (badness 3281) in paragraph at lines 524--524
 \TU/lmr/m/n/10 rio Direito e Esquerdo Na
  []
 
 
-Underfull \hbox (badness 2990) in paragraph at lines 519--519
+Underfull \hbox (badness 2990) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Compreensão De Inferências
  []
 
 
-Underfull \hbox (badness 3701) in paragraph at lines 519--519
+Underfull \hbox (badness 3701) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tência Em Crianças Pré e
  []
 
 
-Underfull \hbox (badness 1092) in paragraph at lines 519--519
+Underfull \hbox (badness 1092) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento Cognitivo e
  []
 
 
-Underfull \hbox (badness 7722) in paragraph at lines 519--519
+Underfull \hbox (badness 7722) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Dos Desvios Do
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Movimento De Abertura-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Fechamento Da Mandíbula
  []
 
 
-Underfull \hbox (badness 4779) in paragraph at lines 519--519
+Underfull \hbox (badness 4779) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Temporomandibulares: Dor,
  []
 
 
-Underfull \hbox (badness 5548) in paragraph at lines 519--519
+Underfull \hbox (badness 5548) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Emg e Posicionamento Da
  []
 
 
-Underfull \hbox (badness 1412) in paragraph at lines 519--519
+Underfull \hbox (badness 1412) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudo Longitudinal Da via
  []
 
 
-Underfull \hbox (badness 1199) in paragraph at lines 519--519
+Underfull \hbox (badness 1199) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Crianças e Adolescentes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Disfagias Neurogênicas Em
  []
 
 
-Underfull \hbox (badness 1917) in paragraph at lines 519--519
+Underfull \hbox (badness 1917) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Dos Egressos Dos
  []
 
 
-Underfull \hbox (badness 8151) in paragraph at lines 519--519
+Underfull \hbox (badness 8151) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Função Coclear Em Altas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Análise Perceptivo-Auditiva,
  []
 
 
-Underfull \hbox (badness 1728) in paragraph at lines 519--519
+Underfull \hbox (badness 1728) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Estática Do Com-
  []
 
 
-Underfull \hbox (badness 1137) in paragraph at lines 519--519
+Underfull \hbox (badness 1137) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Dinâmicos Da Superfície De
  []
 
 
-Underfull \hbox (badness 1342) in paragraph at lines 519--519
+Underfull \hbox (badness 1342) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Implicações Da Contribuição
  []
 
 
-Underfull \hbox (badness 3884) in paragraph at lines 519--519
+Underfull \hbox (badness 3884) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Goniométrica Das
  []
 
 
-Underfull \hbox (badness 3557) in paragraph at lines 519--519
+Underfull \hbox (badness 3557) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Influência Da Musicoterapia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Potenciais Evocados
  []
 
 
-Underfull \hbox (badness 1092) in paragraph at lines 519--519
+Underfull \hbox (badness 1092) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudos Sobre Fala, Lingua-
  []
 
 
-Underfull \hbox (badness 1127) in paragraph at lines 519--519
+Underfull \hbox (badness 1127) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Postural e Função
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 519--519
+Underfull \hbox (badness 1400) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Down e Bottom-Up No Po-
  []
 
 
-Underfull \hbox (badness 1888) in paragraph at lines 519--519
+Underfull \hbox (badness 1888) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Revascularização Do Miocár-
  []
 
 
-Underfull \hbox (badness 3471) in paragraph at lines 519--519
+Underfull \hbox (badness 3471) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização Da Evolução
  []
 
 
-Underfull \hbox (badness 2865) in paragraph at lines 519--519
+Underfull \hbox (badness 2865) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Fisioterapia Em Ginecologia
  []
 
 
-Underfull \hbox (badness 1377) in paragraph at lines 519--519
+Underfull \hbox (badness 1377) in paragraph at lines 524--524
 \TU/lmr/m/n/10 mulo De Fala Em Crianças
  []
 
 
-Underfull \hbox (badness 1259) in paragraph at lines 519--519
+Underfull \hbox (badness 1259) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Linguagem e Transtorno De
  []
 
 
-Underfull \hbox (badness 1735) in paragraph at lines 519--519
+Underfull \hbox (badness 1735) in paragraph at lines 524--524
 \TU/lmr/m/n/10 vens Atletas Praticantes De
  []
 
 
-Underfull \hbox (badness 2662) in paragraph at lines 519--519
+Underfull \hbox (badness 2662) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Processamento Auditivo Em
  []
 
 
-Underfull \hbox (badness 1077) in paragraph at lines 519--519
+Underfull \hbox (badness 1077) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Comparação Da Eficácia De
  []
 
 
-Underfull \hbox (badness 3679) in paragraph at lines 519--519
+Underfull \hbox (badness 3679) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Eletroestimulação Do Nervo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Habilidades Metafonológicas
  []
 
 
-Underfull \hbox (badness 4927) in paragraph at lines 519--519
+Underfull \hbox (badness 4927) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Comparação Entre Freqüên-
  []
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 519--519
+Underfull \hbox (badness 1496) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Adultos: o Efeito Nas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Emissões Otoacústicas Por
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Estímulo-Frequência e Por
  []
 
 
-Underfull \hbox (badness 4556) in paragraph at lines 519--519
+Underfull \hbox (badness 4556) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ficits De Linguagem e De
  []
 
 
-Underfull \hbox (badness 1205) in paragraph at lines 519--519
+Underfull \hbox (badness 1205) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Sensório-Motora Associada à
  []
 
 
-Underfull \hbox (badness 1803) in paragraph at lines 519--519
+Underfull \hbox (badness 1803) in paragraph at lines 524--524
 \TU/lmr/m/n/10 lise Na Magnitude Da Res-
  []
 
 
-Underfull \hbox (badness 4995) in paragraph at lines 519--519
+Underfull \hbox (badness 4995) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Aplica-
  []
 
 
-Underfull \hbox (badness 4108) in paragraph at lines 519--519
+Underfull \hbox (badness 4108) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tivo Móvel Para Promoção
  []
 
 
-Underfull \hbox (badness 3098) in paragraph at lines 519--519
+Underfull \hbox (badness 3098) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Teleaudiometria: Um Novo
  []
 
 
-Underfull \hbox (badness 1748) in paragraph at lines 519--519
+Underfull \hbox (badness 1748) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Surdos Sinalizadores Com e
  []
 
 
-Underfull \hbox (badness 1622) in paragraph at lines 519--519
+Underfull \hbox (badness 1622) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Estraté-
  []
 
 
-Underfull \hbox (badness 3746) in paragraph at lines 519--519
+Underfull \hbox (badness 3746) in paragraph at lines 524--524
 \TU/lmr/m/n/10 gias Pedagógicas Inovadoras
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Intervenção Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 4647) in paragraph at lines 519--519
+Underfull \hbox (badness 4647) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ditivo Para Escolares Com
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Intervenção Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 3492) in paragraph at lines 519--519
+Underfull \hbox (badness 3492) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Adolescentes Com Síndrome
  []
 
 
-Underfull \hbox (badness 5832) in paragraph at lines 519--519
+Underfull \hbox (badness 5832) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Treinamento Auditivo Com-
  []
 
 
-Underfull \hbox (badness 2707) in paragraph at lines 519--519
+Underfull \hbox (badness 2707) in paragraph at lines 524--524
 \TU/lmr/m/n/10 putadorizado Verbal e Não-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Verbal Em Crianças Com
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 1158) in paragraph at lines 519--519
+Underfull \hbox (badness 1158) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento, Acurácia e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Treinamento Auditivo Em
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Transtornos Do Processa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 2173) in paragraph at lines 519--519
+Underfull \hbox (badness 2173) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Síndromes e Alterações
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Nas Alterações Específicas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Do Desenvolvimento Da
  []
 
 
-Underfull \hbox (badness 2556) in paragraph at lines 519--519
+Underfull \hbox (badness 2556) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cícios De Estabilização Seg-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Treino Sensorial Auditivo,
  []
 
 
-Underfull \hbox (badness 6204) in paragraph at lines 519--519
+Underfull \hbox (badness 6204) in paragraph at lines 524--524
 \TU/lmr/m/n/10 De Atenção: Efeitos Nas
  []
 
 
-Underfull \hbox (badness 3148) in paragraph at lines 519--519
+Underfull \hbox (badness 3148) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Laboratório De Investigação
  []
 
 
-Underfull \hbox (badness 4217) in paragraph at lines 519--519
+Underfull \hbox (badness 4217) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Fonoaudiológica Nos Distúr-
  []
 
 
-Underfull \hbox (badness 6493) in paragraph at lines 519--519
+Underfull \hbox (badness 6493) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Medidas Fonológicas e Ar-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ticulatórias Em Crianças
  []
 
 
-Underfull \hbox (badness 5403) in paragraph at lines 519--519
+Underfull \hbox (badness 5403) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Com Transtorno Fonológico
  []
 
 
-Underfull \hbox (badness 1286) in paragraph at lines 519--519
+Underfull \hbox (badness 1286) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Comportamental Versus Pro-
  []
 
 
-Underfull \hbox (badness 2213) in paragraph at lines 519--519
+Underfull \hbox (badness 2213) in paragraph at lines 524--524
 \TU/lmr/m/n/10 De Fisioterapia Comparadas
  []
 
 
-Underfull \hbox (badness 2600) in paragraph at lines 519--519
+Underfull \hbox (badness 2600) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Neurodesenvolvimento e
  []
 
 
-Underfull \hbox (badness 1038) in paragraph at lines 519--519
+Underfull \hbox (badness 1038) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeito De Exercícios De Es-
  []
 
 
-Underfull \hbox (badness 1112) in paragraph at lines 519--519
+Underfull \hbox (badness 1112) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Idade: Ensaio Clínico Cego
  []
 
 
-Underfull \hbox (badness 3291) in paragraph at lines 519--519
+Underfull \hbox (badness 3291) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cação e Desempenho Sócio-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Pesquisas Fonoaudiológicas
  []
 
 
-Underfull \hbox (badness 1337) in paragraph at lines 519--519
+Underfull \hbox (badness 1337) in paragraph at lines 524--524
 \TU/lmr/m/n/10 gica Crônica De Camundon-
  []
 
 
-Underfull \hbox (badness 1609) in paragraph at lines 519--519
+Underfull \hbox (badness 1609) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Crianças Com Síndrome De
  []
 
 
-Underfull \hbox (badness 1888) in paragraph at lines 519--519
+Underfull \hbox (badness 1888) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Protocolo De Risco Para a
  []
 
 
-Underfull \hbox (badness 1158) in paragraph at lines 519--519
+Underfull \hbox (badness 1158) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cociliar Nasal, as Proprieda-
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 519--519
+Underfull \hbox (badness 1024) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Qualidade De Vida Na Pes-
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 519--519
+Underfull \hbox (badness 1436) in paragraph at lines 524--524
 \TU/lmr/m/n/10 soa Com Deficiência Intelec-
  []
 
 
-Underfull \hbox (badness 1320) in paragraph at lines 519--519
+Underfull \hbox (badness 1320) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeitos Da Reabilitação Vir-
  []
 
 
-Underfull \hbox (badness 5475) in paragraph at lines 519--519
+Underfull \hbox (badness 5475) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tual No Controle Postural,
  []
 
 
-Underfull \hbox (badness 1509) in paragraph at lines 519--519
+Underfull \hbox (badness 1509) in paragraph at lines 524--524
 \TU/lmr/m/n/10 dução De Fala e Cognitivo-
  []
 
 
-Underfull \hbox (badness 4832) in paragraph at lines 519--519
+Underfull \hbox (badness 4832) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Linguísticas No Diagnóstico
  []
 
 
-Underfull \hbox (badness 3019) in paragraph at lines 519--519
+Underfull \hbox (badness 3019) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Validação Do Protocolo De
  []
 
 
-Underfull \hbox (badness 1845) in paragraph at lines 519--519
+Underfull \hbox (badness 1845) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Identificação De Fatores De
  []
 
 
-Underfull \hbox (badness 3884) in paragraph at lines 519--519
+Underfull \hbox (badness 3884) in paragraph at lines 524--524
 \TU/lmr/m/n/10 lidade De Vida De Indiví-
  []
 
 
-Underfull \hbox (badness 2653) in paragraph at lines 519--519
+Underfull \hbox (badness 2653) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeitos De Uma Auto Per-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeitos Do Envelhecimento,
  []
 
 
-Underfull \hbox (badness 4279) in paragraph at lines 519--519
+Underfull \hbox (badness 4279) in paragraph at lines 524--524
 \TU/lmr/m/n/10 vioural Change Intervention
  []
 
 
-Underfull \hbox (badness 1484) in paragraph at lines 519--519
+Underfull \hbox (badness 1484) in paragraph at lines 524--524
 \TU/lmr/m/n/10 and Standard Exercise Trai-
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 519--519
+Underfull \hbox (badness 2057) in paragraph at lines 524--524
 \TU/lmr/m/n/10 troacupuntura Em Pacientes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudos Metodológi-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cos/Instrumentais Em Bio-
  []
 
 
-Underfull \hbox (badness 1708) in paragraph at lines 519--519
+Underfull \hbox (badness 1708) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudos Para o Avanço Na
  []
 
 
-Underfull \hbox (badness 4416) in paragraph at lines 519--519
+Underfull \hbox (badness 4416) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Asma Persistente Moderada
  []
 
 
-Underfull \hbox (badness 2142) in paragraph at lines 519--519
+Underfull \hbox (badness 2142) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Fisioterapia Na Educação e
  []
 
 
-Underfull \hbox (badness 2865) in paragraph at lines 519--519
+Underfull \hbox (badness 2865) in paragraph at lines 524--524
 \TU/lmr/m/n/10 forto, Motivação e Envolvi-
  []
 
 
-Underfull \hbox (badness 1668) in paragraph at lines 519--519
+Underfull \hbox (badness 1668) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ratormônio e Creatinina Na
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 519--519
+Underfull \hbox (badness 1024) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Influência De Um Programa
  []
 
 
-Underfull \hbox (badness 1789) in paragraph at lines 519--519
+Underfull \hbox (badness 1789) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Mastectomia e Reconstrução
  []
 
 
-Underfull \hbox (badness 2103) in paragraph at lines 519--519
+Underfull \hbox (badness 2103) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Nos Tratamentos Clínicos e
  []
 
 
-Underfull \hbox (badness 1231) in paragraph at lines 519--519
+Underfull \hbox (badness 1231) in paragraph at lines 524--524
 \TU/lmr/m/n/10 enças Respiratórias Obstruti-
  []
 
 
-Underfull \hbox (badness 1694) in paragraph at lines 519--519
+Underfull \hbox (badness 1694) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Trabalhadores De Uma Em-
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 519--519
+Underfull \hbox (badness 1436) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Prevalência De Dor Lombar
  []
 
 
-Underfull \hbox (badness 1043) in paragraph at lines 519--519
+Underfull \hbox (badness 1043) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Prevalência De Incontinência
  []
 
 
-Underfull \hbox (badness 3826) in paragraph at lines 519--519
+Underfull \hbox (badness 3826) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tervenção Fisioterapêutica e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Queixas Osteomusculares e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Reabilitação Pulmonar Em
  []
 
 
-Underfull \hbox (badness 1931) in paragraph at lines 519--519
+Underfull \hbox (badness 1931) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Resposta Imune e Sintomas
  []
 
 
-Underfull \hbox (badness 2980) in paragraph at lines 519--519
+Underfull \hbox (badness 2980) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Validação De Marcadores e
  []
 
 
-Underfull \hbox (badness 1132) in paragraph at lines 519--519
+Underfull \hbox (badness 1132) in paragraph at lines 524--524
 \TU/lmr/m/n/10 e Periférica: Ensaio Clínico
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Transcutânea (Tens) Para
  []
 
 
-Underfull \hbox (badness 5036) in paragraph at lines 519--519
+Underfull \hbox (badness 5036) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Redução Dos Sintomas De
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Neuropatia Periférica In-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 duzida Por Quimioterapia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Validação Do Instrumento:
  []
 
 
-Underfull \hbox (badness 4467) in paragraph at lines 519--519
+Underfull \hbox (badness 4467) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Versão Brasileira Da Short
  []
 
 
-Underfull \hbox (badness 1038) in paragraph at lines 519--519
+Underfull \hbox (badness 1038) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Versão Masculina (Qgpm-m):
  []
 
 
-Underfull \hbox (badness 3019) in paragraph at lines 519--519
+Underfull \hbox (badness 3019) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Variabilidade Da Frequência
  []
 
 
-Underfull \hbox (badness 2626) in paragraph at lines 519--519
+Underfull \hbox (badness 2626) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Na Intervenção Fonoaudioló-
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 519--519
+Underfull \hbox (badness 1400) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Auditiva Periférica
  []
 
 
-Underfull \hbox (badness 2781) in paragraph at lines 519--519
+Underfull \hbox (badness 2781) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Community of Practice: a
  []
 
 
-Underfull \hbox (badness 6675) in paragraph at lines 519--519
+Underfull \hbox (badness 6675) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Eficácia Dos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Protetores Auditivos, Utili-
  []
 
 
-Underfull \hbox (badness 2961) in paragraph at lines 519--519
+Underfull \hbox (badness 2961) in paragraph at lines 524--524
 \TU/lmr/m/n/10 zando “microphone in Real
  []
 
 
-Underfull \hbox (badness 2653) in paragraph at lines 519--519
+Underfull \hbox (badness 2653) in paragraph at lines 524--524
 \TU/lmr/m/n/10 e Portadores De Alterações
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Aprendizagem Motora Por
  []
 
 
-Underfull \hbox (badness 2753) in paragraph at lines 519--519
+Underfull \hbox (badness 2753) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Meio De Realidade Aumen-
  []
 
 
-Underfull \hbox (badness 2103) in paragraph at lines 519--519
+Underfull \hbox (badness 2103) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Inteligibilidade
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 519--519
+Underfull \hbox (badness 1521) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Efeitos Das Técnicas Vocais
  []
 
 
-Underfull \hbox (badness 2884) in paragraph at lines 519--519
+Underfull \hbox (badness 2884) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Pacientes Com Imobili-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Assistência Fisioterapêutica
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Público Geral De Grande
  []
 
 [6
 
 ]
-Underfull \hbox (badness 1430) in paragraph at lines 519--519
+Underfull \hbox (badness 1430) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Construção Da Intersetoriali-
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 519--519
+Underfull \hbox (badness 2368) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Qualidade De
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Ações
  []
 
 
-Underfull \hbox (badness 3219) in paragraph at lines 519--519
+Underfull \hbox (badness 3219) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Que Facilitem a Permanên-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cia De Trabalhadores Da
  []
 
 
-Underfull \hbox (badness 2846) in paragraph at lines 519--519
+Underfull \hbox (badness 2846) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Universidade De São Paulo
  []
 
 
-Underfull \hbox (badness 3861) in paragraph at lines 519--519
+Underfull \hbox (badness 3861) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Com Restrições Laborativas
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 519--519
+Underfull \hbox (badness 2368) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Da Qualidade De
  []
 
 
-Underfull \hbox (badness 1389) in paragraph at lines 519--519
+Underfull \hbox (badness 1389) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Aquisição e Desenvolvimento
  []
 
 
-Underfull \hbox (badness 1389) in paragraph at lines 519--519
+Underfull \hbox (badness 1389) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Aquisição e Desenvolvimento
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Atividade Física Adaptada
  []
 
 
-Underfull \hbox (badness 2401) in paragraph at lines 519--519
+Underfull \hbox (badness 2401) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Influência De Fatores Orga-
  []
 
 
-Underfull \hbox (badness 2318) in paragraph at lines 519--519
+Underfull \hbox (badness 2318) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Do Processamento
  []
 
 
-Underfull \hbox (badness 1014) in paragraph at lines 519--519
+Underfull \hbox (badness 1014) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Jogos Eletrônicos - Paralisia
  []
 
 
-Underfull \hbox (badness 1137) in paragraph at lines 519--519
+Underfull \hbox (badness 1137) in paragraph at lines 524--524
 \TU/lmr/m/n/10 fissional No Âmbito Da Re-
  []
 
 
-Underfull \hbox (badness 2103) in paragraph at lines 519--519
+Underfull \hbox (badness 2103) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Atuação Fonoaudiológica No
  []
 
 [7]
-Underfull \hbox (badness 1067) in paragraph at lines 519--519
+Underfull \hbox (badness 1067) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 o Impacto Da Violência No
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização De Recém-
  []
 
 
-Underfull \hbox (badness 2875) in paragraph at lines 519--519
+Underfull \hbox (badness 2875) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação e Tratamento Do
  []
 
 
-Underfull \hbox (badness 1810) in paragraph at lines 519--519
+Underfull \hbox (badness 1810) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Teias: Terapia Ocupacional,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Teste
  []
 
 
-Underfull \hbox (badness 1360) in paragraph at lines 519--519
+Underfull \hbox (badness 1360) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Para Avaliação Do Mascara-
  []
 
 
-Underfull \hbox (badness 1960) in paragraph at lines 519--519
+Underfull \hbox (badness 1960) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização Das Articula-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Alterações Do Desenvolvi-
  []
 
 [8]
-Underfull \hbox (badness 1092) in paragraph at lines 519--519
+Underfull \hbox (badness 1092) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento e Validação
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização Funcional
  []
 
 
-Underfull \hbox (badness 3128) in paragraph at lines 519--519
+Underfull \hbox (badness 3128) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Da Comunicação De Bebês
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Posteriormente Diagnosti-
  []
 
 
-Underfull \hbox (badness 2970) in paragraph at lines 519--519
+Underfull \hbox (badness 2970) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cados Como Portadores De
  []
 
 
-Underfull \hbox (badness 3088) in paragraph at lines 519--519
+Underfull \hbox (badness 3088) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Distúrbios Do Espectro Do
  []
 
 
-Underfull \hbox (badness 2165) in paragraph at lines 519--519
+Underfull \hbox (badness 2165) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Terapia Ocupacional, Práxis
  []
 
 
-Underfull \hbox (badness 7221) in paragraph at lines 519--519
+Underfull \hbox (badness 7221) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Reabilitação Vestibular Em
  []
 
 
-Underfull \hbox (badness 1221) in paragraph at lines 519--519
+Underfull \hbox (badness 1221) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Professores Durante a Ativi-
  []
 
 
-Underfull \hbox (badness 7186) in paragraph at lines 519--519
+Underfull \hbox (badness 7186) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Trabalhar Na Magistratura,
  []
 
 
-Underfull \hbox (badness 2573) in paragraph at lines 519--519
+Underfull \hbox (badness 2573) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Construção Da Subjetiviade,
  []
 
 
-Underfull \hbox (badness 1412) in paragraph at lines 519--519
+Underfull \hbox (badness 1412) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudo Da Função Auditiva
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 519--519
+Underfull \hbox (badness 2057) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Por Meio Dos Testes Com-
  []
 
 
-Underfull \hbox (badness 1383) in paragraph at lines 519--519
+Underfull \hbox (badness 1383) in paragraph at lines 524--524
 \TU/lmr/m/n/10 portamentais, Eletroacústicos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desempenho De Indivíduos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Com Lesão De Hemisfé-
  []
 
 
-Underfull \hbox (badness 3281) in paragraph at lines 519--519
+Underfull \hbox (badness 3281) in paragraph at lines 524--524
 \TU/lmr/m/n/10 rio Direito e Esquerdo Na
  []
 
 
-Underfull \hbox (badness 2990) in paragraph at lines 519--519
+Underfull \hbox (badness 2990) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Compreensão De Inferências
  []
 
 [9]
-Underfull \hbox (badness 3701) in paragraph at lines 519--519
+Underfull \hbox (badness 3701) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tência Em Crianças Pré e
  []
 
 
-Underfull \hbox (badness 1092) in paragraph at lines 519--519
+Underfull \hbox (badness 1092) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento Cognitivo e
  []
 
 
-Underfull \hbox (badness 7722) in paragraph at lines 519--519
+Underfull \hbox (badness 7722) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Dos Desvios Do
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Movimento De Abertura-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Fechamento Da Mandíbula
  []
 
 
-Underfull \hbox (badness 4779) in paragraph at lines 519--519
+Underfull \hbox (badness 4779) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Temporomandibulares: Dor,
  []
 
 
-Underfull \hbox (badness 5548) in paragraph at lines 519--519
+Underfull \hbox (badness 5548) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Emg e Posicionamento Da
  []
 
 
-Underfull \hbox (badness 1412) in paragraph at lines 519--519
+Underfull \hbox (badness 1412) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudo Longitudinal Da via
  []
 
 
-Underfull \hbox (badness 1199) in paragraph at lines 519--519
+Underfull \hbox (badness 1199) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Crianças e Adolescentes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Disfagias Neurogênicas Em
  []
 
 
-Underfull \hbox (badness 1917) in paragraph at lines 519--519
+Underfull \hbox (badness 1917) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Dos Egressos Dos
  []
 
 
-Underfull \hbox (badness 8151) in paragraph at lines 519--519
+Underfull \hbox (badness 8151) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Função Coclear Em Altas
  []
 
 [10]
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Análise Perceptivo-Auditiva,
  []
 
 
-Underfull \hbox (badness 1728) in paragraph at lines 519--519
+Underfull \hbox (badness 1728) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Estática Do Com-
  []
 
 
-Underfull \hbox (badness 1137) in paragraph at lines 519--519
+Underfull \hbox (badness 1137) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Dinâmicos Da Superfície De
  []
 
 
-Underfull \hbox (badness 1342) in paragraph at lines 519--519
+Underfull \hbox (badness 1342) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Implicações Da Contribuição
  []
 
 
-Underfull \hbox (badness 3884) in paragraph at lines 519--519
+Underfull \hbox (badness 3884) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Goniométrica Das
  []
 
 
-Underfull \hbox (badness 3557) in paragraph at lines 519--519
+Underfull \hbox (badness 3557) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Influência Da Musicoterapia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Potenciais Evocados
  []
 
 [11]
-Underfull \hbox (badness 1092) in paragraph at lines 519--519
+Underfull \hbox (badness 1092) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudos Sobre Fala, Lingua-
  []
 
 
-Underfull \hbox (badness 1127) in paragraph at lines 519--519
+Underfull \hbox (badness 1127) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Avaliação Postural e Função
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 519--519
+Underfull \hbox (badness 1400) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Down e Bottom-Up No Po-
  []
 
 
-Underfull \hbox (badness 1888) in paragraph at lines 519--519
+Underfull \hbox (badness 1888) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Revascularização Do Miocár-
  []
 
 
-Underfull \hbox (badness 3471) in paragraph at lines 519--519
+Underfull \hbox (badness 3471) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Caracterização Da Evolução
  []
 
 
-Underfull \hbox (badness 2865) in paragraph at lines 519--519
+Underfull \hbox (badness 2865) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Fisioterapia Em Ginecologia
  []
 
 
-Underfull \hbox (badness 1377) in paragraph at lines 519--519
+Underfull \hbox (badness 1377) in paragraph at lines 524--524
 \TU/lmr/m/n/10 mulo De Fala Em Crianças
  []
 
 
-Underfull \hbox (badness 1259) in paragraph at lines 519--519
+Underfull \hbox (badness 1259) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Linguagem e Transtorno De
  []
 
 
-Underfull \hbox (badness 1735) in paragraph at lines 519--519
+Underfull \hbox (badness 1735) in paragraph at lines 524--524
 \TU/lmr/m/n/10 vens Atletas Praticantes De
  []
 
 [12]
-Underfull \hbox (badness 2662) in paragraph at lines 519--519
+Underfull \hbox (badness 2662) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Processamento Auditivo Em
  []
 
 
-Underfull \hbox (badness 1077) in paragraph at lines 519--519
+Underfull \hbox (badness 1077) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Comparação Da Eficácia De
  []
 
 
-Underfull \hbox (badness 3679) in paragraph at lines 519--519
+Underfull \hbox (badness 3679) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Eletroestimulação Do Nervo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Habilidades Metafonológicas
  []
 
 
-Underfull \hbox (badness 4927) in paragraph at lines 519--519
+Underfull \hbox (badness 4927) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Comparação Entre Freqüên-
  []
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 519--519
+Underfull \hbox (badness 1496) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Adultos: o Efeito Nas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Emissões Otoacústicas Por
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Estímulo-Frequência e Por
  []
 
 
-Underfull \hbox (badness 4556) in paragraph at lines 519--519
+Underfull \hbox (badness 4556) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ficits De Linguagem e De
  []
 
 
-Underfull \hbox (badness 1205) in paragraph at lines 519--519
+Underfull \hbox (badness 1205) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Sensório-Motora Associada à
  []
 
 [13]
-Underfull \hbox (badness 1803) in paragraph at lines 519--519
+Underfull \hbox (badness 1803) in paragraph at lines 524--524
 \TU/lmr/m/n/10 lise Na Magnitude Da Res-
  []
 
 
-Underfull \hbox (badness 4995) in paragraph at lines 519--519
+Underfull \hbox (badness 4995) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Aplica-
  []
 
 
-Underfull \hbox (badness 4108) in paragraph at lines 519--519
+Underfull \hbox (badness 4108) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tivo Móvel Para Promoção
  []
 
 
-Underfull \hbox (badness 3098) in paragraph at lines 519--519
+Underfull \hbox (badness 3098) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Teleaudiometria: Um Novo
  []
 
 
-Underfull \hbox (badness 1748) in paragraph at lines 519--519
+Underfull \hbox (badness 1748) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Surdos Sinalizadores Com e
  []
 
 
-Underfull \hbox (badness 1622) in paragraph at lines 519--519
+Underfull \hbox (badness 1622) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento De Estraté-
  []
 
 
-Underfull \hbox (badness 3746) in paragraph at lines 519--519
+Underfull \hbox (badness 3746) in paragraph at lines 524--524
 \TU/lmr/m/n/10 gias Pedagógicas Inovadoras
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Intervenção Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 4647) in paragraph at lines 519--519
+Underfull \hbox (badness 4647) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ditivo Para Escolares Com
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Intervenção Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 3492) in paragraph at lines 519--519
+Underfull \hbox (badness 3492) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Adolescentes Com Síndrome
  []
 
 
-Underfull \hbox (badness 5832) in paragraph at lines 519--519
+Underfull \hbox (badness 5832) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Treinamento Auditivo Com-
  []
 
 
-Underfull \hbox (badness 2707) in paragraph at lines 519--519
+Underfull \hbox (badness 2707) in paragraph at lines 524--524
 \TU/lmr/m/n/10 putadorizado Verbal e Não-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Verbal Em Crianças Com
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 1158) in paragraph at lines 519--519
+Underfull \hbox (badness 1158) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Desenvolvimento, Acurácia e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Treinamento Auditivo Em
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Transtornos Do Processa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 2173) in paragraph at lines 519--519
+Underfull \hbox (badness 2173) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Síndromes e Alterações
  []
 
 [14]
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Investigação Fonoaudiológica
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Nas Alterações Específicas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Do Desenvolvimento Da
  []
 
 
-Underfull \hbox (badness 2556) in paragraph at lines 519--519
+Underfull \hbox (badness 2556) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cícios De Estabilização Seg-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Treino Sensorial Auditivo,
  []
 
 
-Underfull \hbox (badness 6204) in paragraph at lines 519--519
+Underfull \hbox (badness 6204) in paragraph at lines 524--524
 \TU/lmr/m/n/10 De Atenção: Efeitos Nas
  []
 
 
-Underfull \hbox (badness 3148) in paragraph at lines 519--519
+Underfull \hbox (badness 3148) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Laboratório De Investigação
  []
 
 
-Underfull \hbox (badness 4217) in paragraph at lines 519--519
+Underfull \hbox (badness 4217) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Fonoaudiológica Nos Distúr-
  []
 
 
-Underfull \hbox (badness 6493) in paragraph at lines 519--519
+Underfull \hbox (badness 6493) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Medidas Fonológicas e Ar-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ticulatórias Em Crianças
  []
 
 
-Underfull \hbox (badness 5403) in paragraph at lines 519--519
+Underfull \hbox (badness 5403) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Com Transtorno Fonológico
  []
 
 
-Underfull \hbox (badness 1286) in paragraph at lines 519--519
+Underfull \hbox (badness 1286) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Comportamental Versus Pro-
  []
 
 
-Underfull \hbox (badness 2213) in paragraph at lines 519--519
+Underfull \hbox (badness 2213) in paragraph at lines 524--524
 \TU/lmr/m/n/10 De Fisioterapia Comparadas
  []
 
 
-Underfull \hbox (badness 2600) in paragraph at lines 519--519
+Underfull \hbox (badness 2600) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Em Neurodesenvolvimento e
  []
 
 
-Underfull \hbox (badness 1038) in paragraph at lines 519--519
+Underfull \hbox (badness 1038) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeito De Exercícios De Es-
  []
 
 
-Underfull \hbox (badness 1112) in paragraph at lines 519--519
+Underfull \hbox (badness 1112) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Idade: Ensaio Clínico Cego
  []
 
 [15]
-Underfull \hbox (badness 3291) in paragraph at lines 519--519
+Underfull \hbox (badness 3291) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cação e Desempenho Sócio-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Pesquisas Fonoaudiológicas
  []
 
 
-Underfull \hbox (badness 1337) in paragraph at lines 519--519
+Underfull \hbox (badness 1337) in paragraph at lines 524--524
 \TU/lmr/m/n/10 gica Crônica De Camundon-
  []
 
 [16]
-Underfull \hbox (badness 1609) in paragraph at lines 519--519
+Underfull \hbox (badness 1609) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Crianças Com Síndrome De
  []
 
 
-Underfull \hbox (badness 1888) in paragraph at lines 519--519
+Underfull \hbox (badness 1888) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Protocolo De Risco Para a
  []
 
 
-Underfull \hbox (badness 1158) in paragraph at lines 519--519
+Underfull \hbox (badness 1158) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cociliar Nasal, as Proprieda-
  []
 
 [17]
-Underfull \hbox (badness 1024) in paragraph at lines 519--519
+Underfull \hbox (badness 1024) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Qualidade De Vida Na Pes-
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 519--519
+Underfull \hbox (badness 1436) in paragraph at lines 524--524
 \TU/lmr/m/n/10 soa Com Deficiência Intelec-
  []
 
 
-Underfull \hbox (badness 1320) in paragraph at lines 519--519
+Underfull \hbox (badness 1320) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeitos Da Reabilitação Vir-
  []
 
 
-Underfull \hbox (badness 5475) in paragraph at lines 519--519
+Underfull \hbox (badness 5475) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tual No Controle Postural,
  []
 
 
-Underfull \hbox (badness 1509) in paragraph at lines 519--519
+Underfull \hbox (badness 1509) in paragraph at lines 524--524
 \TU/lmr/m/n/10 dução De Fala e Cognitivo-
  []
 
 
-Underfull \hbox (badness 4832) in paragraph at lines 519--519
+Underfull \hbox (badness 4832) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Linguísticas No Diagnóstico
  []
 
 
-Underfull \hbox (badness 3019) in paragraph at lines 519--519
+Underfull \hbox (badness 3019) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Validação Do Protocolo De
  []
 
 
-Underfull \hbox (badness 1845) in paragraph at lines 519--519
+Underfull \hbox (badness 1845) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Identificação De Fatores De
  []
 
 
-Underfull \hbox (badness 3884) in paragraph at lines 519--519
+Underfull \hbox (badness 3884) in paragraph at lines 524--524
 \TU/lmr/m/n/10 lidade De Vida De Indiví-
  []
 
 
-Underfull \hbox (badness 2653) in paragraph at lines 519--519
+Underfull \hbox (badness 2653) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeitos De Uma Auto Per-
  []
 
 [18]
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Efeitos Do Envelhecimento,
  []
 
 
-Underfull \hbox (badness 4279) in paragraph at lines 519--519
+Underfull \hbox (badness 4279) in paragraph at lines 524--524
 \TU/lmr/m/n/10 vioural Change Intervention
  []
 
 
-Underfull \hbox (badness 1484) in paragraph at lines 519--519
+Underfull \hbox (badness 1484) in paragraph at lines 524--524
 \TU/lmr/m/n/10 and Standard Exercise Trai-
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 519--519
+Underfull \hbox (badness 2057) in paragraph at lines 524--524
 \TU/lmr/m/n/10 troacupuntura Em Pacientes
  []
 
 [19]
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudos Metodológi-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 cos/Instrumentais Em Bio-
  []
 
 [20]
-Underfull \hbox (badness 1708) in paragraph at lines 519--519
+Underfull \hbox (badness 1708) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Estudos Para o Avanço Na
  []
 
 
-Underfull \hbox (badness 4416) in paragraph at lines 519--519
+Underfull \hbox (badness 4416) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Asma Persistente Moderada
  []
 
 
-Underfull \hbox (badness 2142) in paragraph at lines 519--519
+Underfull \hbox (badness 2142) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Fisioterapia Na Educação e
  []
 
 
-Underfull \hbox (badness 2865) in paragraph at lines 519--519
+Underfull \hbox (badness 2865) in paragraph at lines 524--524
 \TU/lmr/m/n/10 forto, Motivação e Envolvi-
  []
 
 [21]
-Underfull \hbox (badness 1668) in paragraph at lines 519--519
+Underfull \hbox (badness 1668) in paragraph at lines 524--524
 \TU/lmr/m/n/10 ratormônio e Creatinina Na
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 519--519
+Underfull \hbox (badness 1024) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Influência De Um Programa
  []
 
 
-Underfull \hbox (badness 1789) in paragraph at lines 519--519
+Underfull \hbox (badness 1789) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Mastectomia e Reconstrução
  []
 
 [22]
-Underfull \hbox (badness 2103) in paragraph at lines 519--519
+Underfull \hbox (badness 2103) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Nos Tratamentos Clínicos e
  []
 
 
-Underfull \hbox (badness 1231) in paragraph at lines 519--519
+Underfull \hbox (badness 1231) in paragraph at lines 524--524
 \TU/lmr/m/n/10 enças Respiratórias Obstruti-
  []
 
 
-Underfull \hbox (badness 1694) in paragraph at lines 519--519
+Underfull \hbox (badness 1694) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Trabalhadores De Uma Em-
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 519--519
+Underfull \hbox (badness 1436) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Prevalência De Dor Lombar
  []
 
 
-Underfull \hbox (badness 1043) in paragraph at lines 519--519
+Underfull \hbox (badness 1043) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Prevalência De Incontinência
  []
 
 [23]
-Underfull \hbox (badness 3826) in paragraph at lines 519--519
+Underfull \hbox (badness 3826) in paragraph at lines 524--524
 \TU/lmr/m/n/10 tervenção Fisioterapêutica e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Queixas Osteomusculares e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Reabilitação Pulmonar Em
  []
 
 [24]
-Underfull \hbox (badness 1931) in paragraph at lines 519--519
+Underfull \hbox (badness 1931) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Resposta Imune e Sintomas
  []
 
 
-Underfull \hbox (badness 2980) in paragraph at lines 519--519
+Underfull \hbox (badness 2980) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Validação De Marcadores e
  []
 
 
-Underfull \hbox (badness 1132) in paragraph at lines 519--519
+Underfull \hbox (badness 1132) in paragraph at lines 524--524
 \TU/lmr/m/n/10 e Periférica: Ensaio Clínico
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Transcutânea (Tens) Para
  []
 
 
-Underfull \hbox (badness 5036) in paragraph at lines 519--519
+Underfull \hbox (badness 5036) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Redução Dos Sintomas De
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Neuropatia Periférica In-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 \TU/lmr/m/n/10 duzida Por Quimioterapia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 519--519
+Underfull \hbox (badness 10000) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Validação Do Instrumento:
  []
 
 
-Underfull \hbox (badness 4467) in paragraph at lines 519--519
+Underfull \hbox (badness 4467) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Versão Brasileira Da Short
  []
 
 [25]
-Underfull \hbox (badness 1038) in paragraph at lines 519--519
+Underfull \hbox (badness 1038) in paragraph at lines 524--524
 \TU/lmr/m/n/10 Versão Masculina (Qgpm-m):
  []
 
 
-Underfull \hbox (badness 3019) in paragraph at lines 519--519
+Underfull \hbox (badness 3019) in paragraph at lines 524--524
 []\TU/lmr/m/n/10 Variabilidade Da Frequência
  []
 
 [26]
-Overfull \hbox (3.09442pt too wide) in paragraph at lines 532--552
- [][] 
+Overfull \hbox (3.09442pt too wide) in alignment at lines 556--556
+[][][][][] 
  []
 
 [27
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 595--595
+Underfull \hbox (badness 10000) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 ABORDAGEM ERGONÔMICA-
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 595--595
+Underfull \hbox (badness 7685) in paragraph at lines 600--600
 \TU/lmr/bx/n/10 FISIOTERAPÊUTICA NA AVALIAÇÃO FUN-
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 595--595
+Underfull \hbox (badness 6741) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 APROFUNDAMENTO FISIOPATOLÓGICO DA
  []
 
 
-Underfull \hbox (badness 1178) in paragraph at lines 595--595
+Underfull \hbox (badness 1178) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 PESQUISA BIBLIOGRÁFICA AUTOMATIZADA
  []
 
 
-Underfull \hbox (badness 5203) in paragraph at lines 595--595
+Underfull \hbox (badness 5203) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 PERSPECTIVAS ATUAIS A RESPEITO DOS
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 595--595
+Underfull \hbox (badness 10000) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 ABORDAGEM ERGONÔMICA-
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 595--595
+Underfull \hbox (badness 7685) in paragraph at lines 600--600
 \TU/lmr/bx/n/10 FISIOTERAPÊUTICA NA AVALIAÇÃO FUN-
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 595--595
+Underfull \hbox (badness 6741) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 APROFUNDAMENTO FISIOPATOLÓGICO DA
  []
 
 
-Underfull \hbox (badness 1178) in paragraph at lines 595--595
+Underfull \hbox (badness 1178) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 PESQUISA BIBLIOGRÁFICA AUTOMATIZADA
  []
 
 [28
 
 ]
-Underfull \hbox (badness 5203) in paragraph at lines 595--595
+Underfull \hbox (badness 5203) in paragraph at lines 600--600
 []\TU/lmr/bx/n/10 PERSPECTIVAS ATUAIS A RESPEITO DOS
  []
 
 [29]
-Underfull \hbox (badness 10000) in paragraph at lines 641--641
+Underfull \hbox (badness 10000) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 ABORDAGEM ERGONÔMICA-
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 641--641
+Underfull \hbox (badness 7685) in paragraph at lines 646--646
 \TU/lmr/bx/n/10 FISIOTERAPÊUTICA NA AVALIAÇÃO FUN-
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 641--641
+Underfull \hbox (badness 6741) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 APROFUNDAMENTO FISIOPATOLÓGICO DA
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 641--641
+Underfull \hbox (badness 1371) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 BASES CONCEITUAIS PARA UMA TERAPIA
  []
 
 
-Underfull \hbox (badness 1178) in paragraph at lines 641--641
+Underfull \hbox (badness 1178) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 PESQUISA BIBLIOGRÁFICA AUTOMATIZADA
  []
 
 
-Underfull \hbox (badness 5203) in paragraph at lines 641--641
+Underfull \hbox (badness 5203) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 PERSPECTIVAS ATUAIS A RESPEITO DOS
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 641--641
+Underfull \hbox (badness 10000) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 ABORDAGEM ERGONÔMICA-
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 641--641
+Underfull \hbox (badness 7685) in paragraph at lines 646--646
 \TU/lmr/bx/n/10 FISIOTERAPÊUTICA NA AVALIAÇÃO FUN-
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 641--641
+Underfull \hbox (badness 6741) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 APROFUNDAMENTO FISIOPATOLÓGICO DA
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 641--641
+Underfull \hbox (badness 1371) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 BASES CONCEITUAIS PARA UMA TERAPIA
  []
 
 
-Underfull \hbox (badness 1178) in paragraph at lines 641--641
+Underfull \hbox (badness 1178) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 PESQUISA BIBLIOGRÁFICA AUTOMATIZADA
  []
 
 [30]
-Underfull \hbox (badness 5203) in paragraph at lines 641--641
+Underfull \hbox (badness 5203) in paragraph at lines 646--646
 []\TU/lmr/bx/n/10 PERSPECTIVAS ATUAIS A RESPEITO DOS
  []
 
 [31]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 676--676
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 681--681
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 676--676
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 681--681
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 676--676
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 681--681
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 676--676
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 681--681
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 657--677
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 681--681
+[][][][][][] 
  []
 
 [32
 
 ]
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 690--721
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 726--726
+[][][][][][] 
  []
 
 [33]
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 730--753
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 759--759
+[][][][][][] 
  []
 
 [34]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 811--811
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 818--818
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 811--811
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 818--818
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 811--811
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 818--818
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 811--811
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 818--818
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 765--812
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 818--818
+[][][][][][] 
  []
 
-[35] [36
+[35]
+Underfull \hbox (badness 10000) in alignment at lines 876--876
+[][][][][] 
+ []
+
+[36
 
 ]
-Overfull \vbox (32.1045pt too high) has occurred while \output is active []
+Overfull \vbox (35.59456pt too high) has occurred while \output is active []
 
 [37]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 926--926
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 933--933
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 926--926
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 933--933
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 926--926
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 933--933
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 926--926
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 933--933
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 933--933
+[][][][][][][]
  []
 
 [38
 
 ]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 976--976
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 983--983
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 976--976
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 983--983
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 976--976
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 983--983
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 976--976
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 983--983
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 983--983
+[][][][][][][]
  []
 
 [39]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1026--1026
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1033--1033
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1026--1026
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1033--1033
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1026--1026
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1033--1033
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1026--1026
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1033--1033
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1033--1033
+[][][][][][][]
  []
 
 [40] [41
 
 
-] [42] [43
+] [42]
+Overfull \hbox (79.17705pt too wide) in alignment at lines 1086--1086
+[][][][][][][][][][][][][] 
+ []
+
+[43
 
 ] [44
 
 ] [45]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1120--1120
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1127--1127
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1120--1120
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1127--1127
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1120--1120
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1127--1127
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1120--1120
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1127--1127
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1127--1127
+[][][][][][] 
  []
 
 [46
 
 ]
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1171--1171
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1178--1178
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1171--1171
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1178--1178
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 [47]
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1197--1197
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1204--1204
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1197--1197
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1204--1204
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 [48]
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1231--1231
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1238--1238
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (10.43704pt too wide) in paragraph at lines 1231--1231
+Overfull \hbox (10.43704pt too wide) in paragraph at lines 1238--1238
 []\TU/lmr/m/n/10 COMPORTAMENTAIS 
  []
 
 
-Overfull \hbox (19.52704pt too wide) in paragraph at lines 1231--1231
+Overfull \hbox (19.52704pt too wide) in paragraph at lines 1238--1238
 []\TU/lmr/m/n/10 ELETROFISIOLÓGICAS 
  []
 
 
-Overfull \hbox (12.4192pt too wide) in paragraph at lines 1231--1231
+Overfull \hbox (12.4192pt too wide) in paragraph at lines 1238--1238
 []\TU/lmr/bx/n/10 PositiveLRC 
  []
 
 
-Overfull \hbox (10.43704pt too wide) in paragraph at lines 1231--1231
+Overfull \hbox (10.43704pt too wide) in paragraph at lines 1238--1238
 []\TU/lmr/m/n/10 COMPORTAMENTAIS 
  []
 
 
-Overfull \hbox (19.52704pt too wide) in paragraph at lines 1231--1231
+Overfull \hbox (19.52704pt too wide) in paragraph at lines 1238--1238
 []\TU/lmr/m/n/10 ELETROFISIOLÓGICAS 
  []
 
 [49]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1261--1261
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1268--1268
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1261--1261
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1268--1268
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1261--1261
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1268--1268
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1261--1261
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1268--1268
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1281--1281
-[]\TU/lmr/bx/n/10 2013|  
+Underfull \hbox (badness 10000) in alignment at lines 1268--1268
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1281--1281
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1288--1288
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1281--1281
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1288--1288
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1281--1281
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1288--1288
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1307--1307
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1288--1288
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1307--1307
-[]\TU/lmr/bx/n/10 2014|  
+Underfull \hbox (badness 10000) in alignment at lines 1288--1288
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1307--1307
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1314--1314
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1307--1307
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1314--1314
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1323--1323
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1314--1314
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1323--1323
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1314--1314
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1323--1323
-[]\TU/lmr/bx/n/10 2015|  
+Underfull \hbox (badness 10000) in alignment at lines 1314--1314
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1323--1323
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1330--1330
+[]|\TU/lmr/bx/n/10 2013|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1330--1330
+[]|\TU/lmr/bx/n/10 2014|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1330--1330
+[]|\TU/lmr/bx/n/10 2015|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1330--1330
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1330--1330
+[][][][][][][]
  []
 
 [50
 
 ]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1382--1382
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1389--1389
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1382--1382
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1389--1389
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1382--1382
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1389--1389
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1382--1382
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1389--1389
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1402--1402
-[]\TU/lmr/bx/n/10 2013|  
+Underfull \hbox (badness 10000) in alignment at lines 1389--1389
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1402--1402
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1409--1409
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1402--1402
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1409--1409
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1402--1402
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1409--1409
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1418--1418
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1409--1409
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1418--1418
-[]\TU/lmr/bx/n/10 2014|  
+Underfull \hbox (badness 10000) in alignment at lines 1409--1409
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1418--1418
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1425--1425
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1418--1418
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1425--1425
+[]|\TU/lmr/bx/n/10 2014|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1425--1425
+[]|\TU/lmr/bx/n/10 2015|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1425--1425
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1425--1425
+[][][][][][][]
  []
 
 [51] [52]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1452--1452
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1459--1459
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1452--1452
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1459--1459
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1452--1452
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1459--1459
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1452--1452
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1459--1459
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1472--1472
-[]\TU/lmr/bx/n/10 2013|  
+Underfull \hbox (badness 10000) in alignment at lines 1459--1459
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1472--1472
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1479--1479
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1472--1472
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1479--1479
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1472--1472
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1479--1479
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1488--1488
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1479--1479
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1488--1488
-[]\TU/lmr/bx/n/10 2014|  
+Underfull \hbox (badness 10000) in alignment at lines 1479--1479
+[][][][][][][]
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1488--1488
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1495--1495
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1488--1488
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1495--1495
+[]|\TU/lmr/bx/n/10 2014|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1495--1495
+[]|\TU/lmr/bx/n/10 2015|  
+ []
+
+
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1495--1495
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1495--1495
+[][][][][][][]
  []
 
 [53]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1525--1525
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1532--1532
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1525--1525
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1532--1532
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1525--1525
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1532--1532
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1525--1525
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1532--1532
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 1501--1526
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 1532--1532
+[][][][][][] 
  []
 
 [54] [55] [56] [57]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1687--1687
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1694--1694
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1687--1687
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1694--1694
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1687--1687
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1694--1694
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1687--1687
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1694--1694
+[]|\TU/lmr/bx/n/10 2016|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1694--1694
+[][][][][][][]
  []
 
 [58]
-Overfull \hbox (31.17876pt too wide) in paragraph at lines 1706--1719
- [][] 
+Overfull \hbox (31.17876pt too wide) in alignment at lines 1725--1725
+[][][][][][][][][] 
  []
 
 [59
 
 ]
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2013/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2013/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2013/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2013/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2014/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2014/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2014/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2014/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2015/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2015/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2015/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2015/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2016/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2016/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1754--1754
-[]\TU/lmr/bx/n/10 2016/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1761--1761
+[]|\TU/lmr/bx/n/10 2016/2|  
  []
 
 
-Overfull \hbox (31.1762pt too wide) in paragraph at lines 1728--1755
- [][] 
+Overfull \hbox (31.1762pt too wide) in alignment at lines 1761--1761
+[][][][][][][][][] 
  []
 
 [60]
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2013/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2013/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2013/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2013/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2014/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2014/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2014/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2014/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2015/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2015/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2015/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2015/2|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2016/1|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2016/1|  
  []
 
 
-Overfull \hbox (1.77951pt too wide) in paragraph at lines 1805--1805
-[]\TU/lmr/bx/n/10 2016/2|  
+Overfull \hbox (1.77951pt too wide) in paragraph at lines 1812--1812
+[]|\TU/lmr/bx/n/10 2016/2|  
  []
 
 
-Overfull \hbox (31.1762pt too wide) in paragraph at lines 1764--1806
- [][] 
+Overfull \hbox (31.1762pt too wide) in alignment at lines 1812--1812
+[][][][][][][][][] 
  []
 
 [61]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1860--1860
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1867--1867
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1860--1860
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1867--1867
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1860--1860
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1867--1867
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 1860--1860
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 1867--1867
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (15.0944pt too wide) in paragraph at lines 1820--1861
- [][] 
+Overfull \hbox (15.0944pt too wide) in alignment at lines 1867--1867
+[][][][][][] 
  []
 
 [62
 
 ]
-Underfull \hbox (badness 3942) in paragraph at lines 1914--1914
+Underfull \hbox (badness 3942) in paragraph at lines 1921--1921
 []\TU/lmr/bx/n/10 Função E Dis-
  []
 
 
-Underfull \hbox (badness 2460) in paragraph at lines 1914--1914
+Underfull \hbox (badness 2460) in paragraph at lines 1921--1921
 []\TU/lmr/bx/n/10 Intervenção So-
  []
 
 
-Underfull \hbox (badness 3557) in paragraph at lines 1914--1914
+Underfull \hbox (badness 3557) in paragraph at lines 1921--1921
 []\TU/lmr/bx/n/10 Celso Ricardo Fernandes De
  []
 
 
-Underfull \hbox (badness 3942) in paragraph at lines 1914--1914
+Underfull \hbox (badness 3942) in paragraph at lines 1921--1921
 []\TU/lmr/bx/n/10 Função E Dis-
  []
 
 
-Underfull \hbox (badness 2460) in paragraph at lines 1914--1914
+Underfull \hbox (badness 2460) in paragraph at lines 1921--1921
 []\TU/lmr/bx/n/10 Intervenção So-
  []
 
 
-Underfull \hbox (badness 3557) in paragraph at lines 1914--1914
+Underfull \hbox (badness 3557) in paragraph at lines 1921--1921
 []\TU/lmr/bx/n/10 Celso Ricardo Fernandes De
  []
 
 [63
 
 ] [64]
-Overfull \hbox (31.17657pt too wide) in paragraph at lines 1927--1978
- [][] 
+Overfull \hbox (31.17657pt too wide) in alignment at lines 1984--1984
+[][][][][][][][][] 
  []
 
 [65
 
 
 ]
-Overfull \vbox (128.1045pt too high) has occurred while \output is active []
+Overfull \vbox (131.48456pt too high) has occurred while \output is active []
 
 [66]
-Overfull \hbox (31.17657pt too wide) in paragraph at lines 1990--2037
- [][] 
+Overfull \hbox (31.17657pt too wide) in alignment at lines 2043--2043
+[][][][][][][][][] 
  []
 
 [67]
-Overfull \vbox (80.1045pt too high) has occurred while \output is active []
+Overfull \vbox (83.48456pt too high) has occurred while \output is active []
 
 [68]
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2013|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2013|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2014|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2014|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2015|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2015|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2016|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2016|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2013|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2013|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2014|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2014|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2015|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2015|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2016|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2016|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2013|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2013|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2014|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2014|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2015|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2015|  
  []
 
 
-Overfull \hbox (8.84317pt too wide) in paragraph at lines 2096--2096
-[]\TU/lmr/m/n/10 2016|  
+Overfull \hbox (9.09317pt too wide) in paragraph at lines 2103--2103
+[]|\TU/lmr/m/n/10 2016|  
  []
 
 
-Overfull \hbox (3.10945pt too wide) in paragraph at lines 2053--2097
- [][] 
+Overfull \hbox (3.10945pt too wide) in alignment at lines 2103--2103
+[][][][][][][][][][][][][] 
  []
 
 [69
@@ -4710,689 +4797,933 @@ Overfull \hbox (3.10945pt too wide) in paragraph at lines 2053--2097
 ]
 Overfull \vbox (35.59456pt too high) has occurred while \output is active []
 
-[70] [71]
-Overfull \hbox (37.73654pt too wide) in paragraph at lines 2158--2201
- [][] 
+[70]
+Underfull \hbox (badness 10000) in alignment at lines 2155--2155
+[][][][][][][][][] 
+ []
+
+[71]
+Overfull \hbox (37.73654pt too wide) in alignment at lines 2207--2207
+[][][][][][][] 
  []
 
 
-Overfull \vbox (20.77946pt too high) has occurred while \output is active []
+Overfull \vbox (21.87952pt too high) has occurred while \output is active []
 
 [72] [73
 
 ] [74]
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 2276--2276
-[]\TU/lmr/bx/n/10 2013|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 2283--2283
+[]|\TU/lmr/bx/n/10 2013|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 2276--2276
-[]\TU/lmr/bx/n/10 2014|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 2283--2283
+[]|\TU/lmr/bx/n/10 2014|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 2276--2276
-[]\TU/lmr/bx/n/10 2015|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 2283--2283
+[]|\TU/lmr/bx/n/10 2015|  
  []
 
 
-Overfull \hbox (1.66045pt too wide) in paragraph at lines 2276--2276
-[]\TU/lmr/bx/n/10 2016|  
+Overfull \hbox (1.66045pt too wide) in paragraph at lines 2283--2283
+[]|\TU/lmr/bx/n/10 2016|  
  []
 
 
-Overfull \hbox (27.09439pt too wide) in paragraph at lines 2228--2277
- [][] 
+Overfull \hbox (27.09439pt too wide) in alignment at lines 2283--2283
+[][][][][][][] 
  []
 
 [75]
-Overfull \hbox (15.09442pt too wide) in paragraph at lines 2290--2342
- [][] 
+Overfull \hbox (15.09442pt too wide) in alignment at lines 2350--2350
+[][][][][][] 
  []
 
 [76]
-Underfull \hbox (badness 2065) in paragraph at lines 2386--2386
+Underfull \hbox (badness 2065) in paragraph at lines 2395--2395
 []\TU/lmr/m/n/10 Declínio De Atividades Instrumentais De
  []
 
 
-Underfull \hbox (badness 3930) in paragraph at lines 2386--2386
+Underfull \hbox (badness 3930) in paragraph at lines 2395--2395
 []\TU/lmr/m/n/10 Multidisciplinary Assessment Of Patients
  []
 
 
-Underfull \hbox (badness 1122) in paragraph at lines 2386--2386
+Underfull \hbox (badness 1122) in paragraph at lines 2395--2395
 \TU/lmr/m/n/10 Analysis By Speckle Tracking Echocardio-
  []
 
 
-Underfull \hbox (badness 2065) in paragraph at lines 2386--2386
+Underfull \hbox (badness 2065) in paragraph at lines 2395--2395
 []\TU/lmr/m/n/10 Declínio De Atividades Instrumentais De
  []
 
 [77
 
 ]
-Underfull \hbox (badness 3930) in paragraph at lines 2386--2386
+Underfull \hbox (badness 3930) in paragraph at lines 2395--2395
 []\TU/lmr/m/n/10 Multidisciplinary Assessment Of Patients
  []
 
 
-Underfull \hbox (badness 1122) in paragraph at lines 2386--2386
+Underfull \hbox (badness 1122) in paragraph at lines 2395--2395
 \TU/lmr/m/n/10 Analysis By Speckle Tracking Echocardio-
  []
 
 [78] [79] [80] [81] [82]
-Underfull \hbox (badness 1371) in paragraph at lines 2490--2490
+Underfull \hbox (badness 1371) in paragraph at lines 2500--2500
 []\TU/lmr/m/n/10 Effects Of Strengthening, Stretching And
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 2490--2490
+Underfull \hbox (badness 1371) in paragraph at lines 2500--2500
 []\TU/lmr/m/n/10 Effects Of Strengthening, Stretching And
  []
 
 [83]
-Underfull \hbox (badness 10000) in paragraph at lines 2513--2513
+Underfull \hbox (badness 10000) in paragraph at lines 2523--2523
 []\TU/lmr/bx/n/10 Stack Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2513--2513
+Underfull \hbox (badness 10000) in paragraph at lines 2523--2523
 []\TU/lmr/bx/n/10 Stack Ex-
  []
 
 [84]
-Underfull \hbox (badness 1371) in paragraph at lines 2573--2573
+Underfull \hbox (badness 1371) in paragraph at lines 2584--2584
 []\TU/lmr/m/n/10 Effects Of Strengthening, Stretching And
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 2573--2573
-[]\TU/lmr/m/n/10 Computer Task Performance By Subjects
+Underfull \hbox (badness 1546) in paragraph at lines 2584--2584
+[]\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 2573--2573
+Underfull \hbox (badness 1122) in paragraph at lines 2584--2584
+\TU/lmr/m/n/10 Analysis By Speckle Tracking Echocardio-
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 2584--2584
 []\TU/lmr/m/n/10 Effects Of Strengthening, Stretching And
  []
 
 [85]
-Underfull \hbox (badness 1436) in paragraph at lines 2573--2573
-[]\TU/lmr/m/n/10 Computer Task Performance By Subjects
+Underfull \hbox (badness 1546) in paragraph at lines 2584--2584
+[]\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
  []
 
-[86] [87] [88] [89] [90] [91]
-Overfull \hbox (3.29105pt too wide) in paragraph at lines 2675--2675
+[86]
+Underfull \hbox (badness 1122) in paragraph at lines 2584--2584
+\TU/lmr/m/n/10 Analysis By Speckle Tracking Echocardio-
+ []
+
+[87] [88] [89] [90] [91]
+Overfull \hbox (3.29105pt too wide) in paragraph at lines 2688--2688
 []\TU/lmr/m/n/10 ccforum.com/content/pdf/cc13069.pdf 
  []
 
 
-Overfull \hbox (3.29105pt too wide) in paragraph at lines 2675--2675
+Overfull \hbox (3.29105pt too wide) in paragraph at lines 2688--2688
 []\TU/lmr/m/n/10 ccforum.com/content/pdf/cc13069.pdf 
  []
 
 [92]
-Overfull \hbox (17.5824pt too wide) in paragraph at lines 2699--2699
+Overfull \hbox (17.5824pt too wide) in paragraph at lines 2712--2712
 []\TU/lmr/bx/n/10 YouTube/Vimeo 
  []
 
 
-Overfull \hbox (17.5824pt too wide) in paragraph at lines 2699--2699
+Overfull \hbox (17.5824pt too wide) in paragraph at lines 2712--2712
 []\TU/lmr/bx/n/10 YouTube/Vimeo 
  []
 
 [93] [94]
-Underfull \hbox (badness 1648) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 The Biopsychosocial Processes In Autism
- []
-
-
-Underfull \hbox (badness 1546) in paragraph at lines 2789--2789
+Underfull \hbox (badness 1546) in paragraph at lines 2808--2808
 []\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
  []
 
 
-Underfull \hbox (badness 3907) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 Dynamic Postural Stability And Muscle
+Overfull \hbox (147.27104pt too wide) in paragraph at lines 2808--2808
+[]\TU/lmr/m/n/10 download.springer.com./static/pdf/164/art%253A10.1007%252Fs004
+55-
  []
 
 
-Underfull \hbox (badness 1755) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 Adolescents With Hiv And Facial Lipoa-
+Underfull \hbox (badness 10000) in paragraph at lines 2808--2808
+\TU/lmr/m/n/10 013-9458-
  []
 
 
-Underfull \hbox (badness 2065) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 Declínio De Atividades Instrumentais De
+Overfull \hbox (34.12103pt too wide) in paragraph at lines 2808--2808
+\TU/lmr/m/n/10 9_f6bca5bc17690cd5f36cf801efd8b7&ext=pdf 
  []
 
 [95]
-Underfull \hbox (badness 1648) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 The Biopsychosocial Processes In Autism
+Underfull \hbox (badness 1546) in paragraph at lines 2808--2808
+[]\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
  []
 
 [96]
-Underfull \hbox (badness 1546) in paragraph at lines 2789--2789
+Overfull \hbox (147.27104pt too wide) in paragraph at lines 2808--2808
+[]\TU/lmr/m/n/10 download.springer.com./static/pdf/164/art%253A10.1007%252Fs004
+55-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2808--2808
+\TU/lmr/m/n/10 013-9458-
+ []
+
+
+Overfull \hbox (34.12103pt too wide) in paragraph at lines 2808--2808
+\TU/lmr/m/n/10 9_f6bca5bc17690cd5f36cf801efd8b7&ext=pdf 
+ []
+
+[97] [98] [99]
+Overfull \hbox (147.27104pt too wide) in paragraph at lines 2879--2879
+[]\TU/lmr/m/n/10 download.springer.com./static/pdf/164/art%253A10.1007%252Fs004
+55-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2879--2879
+\TU/lmr/m/n/10 013-9458-
+ []
+
+
+Overfull \hbox (34.12103pt too wide) in paragraph at lines 2879--2879
+\TU/lmr/m/n/10 9_f6bca5bc17690cd5f36cf801efd8b7&ext=pdf 
+ []
+
+
+Underfull \hbox (badness 1546) in paragraph at lines 2879--2879
+[]\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
+ []
+
+[100]
+Overfull \hbox (147.27104pt too wide) in paragraph at lines 2879--2879
+[]\TU/lmr/m/n/10 download.springer.com./static/pdf/164/art%253A10.1007%252Fs004
+55-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2879--2879
+\TU/lmr/m/n/10 013-9458-
+ []
+
+
+Overfull \hbox (34.12103pt too wide) in paragraph at lines 2879--2879
+\TU/lmr/m/n/10 9_f6bca5bc17690cd5f36cf801efd8b7&ext=pdf 
+ []
+
+[101]
+Underfull \hbox (badness 1546) in paragraph at lines 2879--2879
+[]\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
+ []
+
+[102] [103] [104]
+Underfull \hbox (badness 1546) in paragraph at lines 2950--2950
 []\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
  []
 
 
-Underfull \hbox (badness 3907) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 Dynamic Postural Stability And Muscle
+Overfull \hbox (147.27104pt too wide) in paragraph at lines 2950--2950
+[]\TU/lmr/m/n/10 download.springer.com./static/pdf/164/art%253A10.1007%252Fs004
+55-
  []
 
 
-Underfull \hbox (badness 1755) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 Adolescents With Hiv And Facial Lipoa-
+Underfull \hbox (badness 10000) in paragraph at lines 2950--2950
+\TU/lmr/m/n/10 013-9458-
  []
 
-[97]
-Underfull \hbox (badness 2065) in paragraph at lines 2789--2789
-[]\TU/lmr/m/n/10 Declínio De Atividades Instrumentais De
+
+Overfull \hbox (34.12103pt too wide) in paragraph at lines 2950--2950
+\TU/lmr/m/n/10 9_f6bca5bc17690cd5f36cf801efd8b7&ext=pdf 
  []
 
-[98] [99]
-Underfull \hbox (badness 1546) in paragraph at lines 2856--2856
+
+Underfull \hbox (badness 1546) in paragraph at lines 2950--2950
 []\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
  []
 
-
-Underfull \hbox (badness 3907) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Dynamic Postural Stability And Muscle
+[105] [106]
+Overfull \hbox (147.27104pt too wide) in paragraph at lines 2950--2950
+[]\TU/lmr/m/n/10 download.springer.com./static/pdf/164/art%253A10.1007%252Fs004
+55-
  []
 
 
-Underfull \hbox (badness 1648) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 The Biopsychosocial Processes In Autism
+Underfull \hbox (badness 10000) in paragraph at lines 2950--2950
+\TU/lmr/m/n/10 013-9458-
  []
 
 
-Underfull \hbox (badness 2065) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Declínio De Atividades Instrumentais De
+Overfull \hbox (34.12103pt too wide) in paragraph at lines 2950--2950
+\TU/lmr/m/n/10 9_f6bca5bc17690cd5f36cf801efd8b7&ext=pdf 
  []
 
+[107] [108] [109]
+File: autoavaliacao-2013-2016_files/figure-latex/3-2-2-sintese-ods-1.png Graphi
+c file (type bmp)
+<autoavaliacao-2013-2016_files/figure-latex/3-2-2-sintese-ods-1.png>
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 9.0pt on input line 3006.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 6.0pt on input line 3006.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 9.00082pt on input line 3006.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 6.00055pt on input line 3006.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 8.99904pt on input line 3006.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 5.99936pt on input line 3006.
+[110
 
-Underfull \hbox (badness 1755) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Adolescents With Hiv And Facial Lipoa-
- []
-
-
-Underfull \hbox (badness 1546) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Efficacy Of Acupuncture And Electroacu-
- []
-
-[100] [101]
-Underfull \hbox (badness 3907) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Dynamic Postural Stability And Muscle
- []
-
-
-Underfull \hbox (badness 1648) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 The Biopsychosocial Processes In Autism
- []
-
-[102]
-Underfull \hbox (badness 2065) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Declínio De Atividades Instrumentais De
- []
-
-
-Underfull \hbox (badness 1755) in paragraph at lines 2856--2856
-[]\TU/lmr/m/n/10 Adolescents With Hiv And Facial Lipoa-
- []
-
-[103] [104] [105
 
 ]
-File: site.png Graphic file (type bmp)
-<site.png>
-[106]
-File: observatorio.png Graphic file (type bmp)
-<observatorio.png>
-[107]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Overfull \hbox (9.64815pt too wide) in paragraph at lines 3058--3058
+ []\TU/lmr/bx/n/9 Intervenção 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Overfull \hbox (6.01215pt too wide) in paragraph at lines 3058--3058
+ []\TU/lmr/bx/n/9 Linguagem 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Overfull \hbox (9.64815pt too wide) in paragraph at lines 3058--3058
+ []\TU/lmr/bx/n/9 Intervenção 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+Overfull \hbox (6.01215pt too wide) in paragraph at lines 3058--3058
+ []\TU/lmr/bx/n/9 Linguagem 
+ []
+
+[111
+
+] [112
+
+] [113]
+Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 AUDIOLOGICAL MANIFESTATIONS IN HIV-POSITIVE
  []
 
 
-Underfull \hbox (badness 1067) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Antonio Guillermo Jose Balbin Villa-
+Underfull \hbox (badness 1917) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Underfull \hbox (badness 1264) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 THE COMPETITION WITH A CONCURRENT COGNITIVE
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
+Underfull \hbox (badness 1314) in paragraph at lines 3141--3141
+\TU/lmr/m/n/10 TASK AFFECTS POSTUROGRAPHIC MEASURES IN PATI-
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
+Underfull \hbox (badness 7981) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Underfull \hbox (badness 5105) in paragraph at lines 3141--3141
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 REFERRED SPEECH-LANGUAGE AND HEARING COM-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+Underfull \hbox (badness 3148) in paragraph at lines 3141--3141
+\TU/lmr/m/n/10 PLAINTS IN THE WESTERN REGION OF SÃO PAULO,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 AUDIOLOGICAL MANIFESTATIONS IN HIV-POSITIVE
  []
 
 
-Underfull \hbox (badness 1292) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Fernanda Grazielle Da Silva Azevedo
+Underfull \hbox (badness 1917) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+Underfull \hbox (badness 1264) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 THE COMPETITION WITH A CONCURRENT COGNITIVE
  []
 
 
-Underfull \hbox (badness 4518) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 CENTRO UNIVERSITÁRIO FUNDAÇÃO SANTO AN-
+Underfull \hbox (badness 1314) in paragraph at lines 3141--3141
+\TU/lmr/m/n/10 TASK AFFECTS POSTUROGRAPHIC MEASURES IN PATI-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 2057) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 UNIVERSITY OF TORONTO - SCARBOROUGH, TO-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[108
-
-]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
- []
-
-[109]
-Underfull \hbox (badness 1067) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Antonio Guillermo Jose Balbin Villa-
- []
-
-[110] [111]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 2744) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
- []
-
-
-Underfull \hbox (badness 2744) in paragraph at lines 3425--3425
-[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[112]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[113]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+Underfull \hbox (badness 7981) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
  []
 
 [114]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 5105) in paragraph at lines 3141--3141
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+[]\TU/lmr/m/n/10 REFERRED SPEECH-LANGUAGE AND HEARING COM-
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 3141--3141
+\TU/lmr/m/n/10 PLAINTS IN THE WESTERN REGION OF SÃO PAULO,
+ []
+
+[115]
+Underfull \hbox (badness 5985) in paragraph at lines 3170--3170
+[]\TU/lmr/m/n/10 BRAZILIAN PORTUGUESE ADAPTATION OF DYSLEXIA
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3170--3170
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3170--3170
+[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
+ []
+
+
+Underfull \hbox (badness 5985) in paragraph at lines 3170--3170
+[]\TU/lmr/m/n/10 BRAZILIAN PORTUGUESE ADAPTATION OF DYSLEXIA
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3170--3170
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3170--3170
+[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
+ []
+
+[116]
+Underfull \hbox (badness 1924) in paragraph at lines 3195--3195
+[]\TU/lmr/m/n/10 ASSESSMENT OF GAIT DEVIATION ON THE BABINSKI-
+ []
+
+
+Underfull \hbox (badness 1924) in paragraph at lines 3195--3195
+[]\TU/lmr/m/n/10 ASSESSMENT OF GAIT DEVIATION ON THE BABINSKI-
+ []
+
+[117] [118]
+Underfull \hbox (badness 1817) in paragraph at lines 3246--3246
+[]\TU/lmr/m/n/10 TINNITUS IS ASSOCIATED WITH REDUCED SOUND LE-
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3246--3246
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3246--3246
+[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
+ []
+
+
+Underfull \hbox (badness 1817) in paragraph at lines 3246--3246
+[]\TU/lmr/m/n/10 TINNITUS IS ASSOCIATED WITH REDUCED SOUND LE-
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3246--3246
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3246--3246
+[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
+ []
+
+[119] [120]
+Underfull \hbox (badness 1286) in paragraph at lines 3291--3291
+[]\TU/lmr/m/n/10 PROCESSAMENTO AUDITIVO (CENTRAL) EM CRIANÇAS
+ []
+
+
+Underfull \hbox (badness 1286) in paragraph at lines 3291--3291
+[]\TU/lmr/m/n/10 PROCESSAMENTO AUDITIVO (CENTRAL) EM CRIANÇAS
+ []
+
+[121] [122] [123]
+File: site.png Graphic file (type bmp)
+<site.png>
+[124
+
+]
+File: observatorio.png Graphic file (type bmp)
+<observatorio.png>
+[125]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 1292) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+
+Underfull \hbox (badness 1067) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Antonio Guillermo Jose Balbin Villa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 1292) in paragraph at lines 3894--3894
 []\TU/lmr/bx/n/10 Fernanda Grazielle Da Silva Azevedo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[115]
-Underfull \hbox (badness 4518) in paragraph at lines 3425--3425
+
+Underfull \hbox (badness 4518) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 CENTRO UNIVERSITÁRIO FUNDAÇÃO SANTO AN-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[116] [117]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[118]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[119]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[120]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[121]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
 
-[122]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[123]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[124]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[125]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[126]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 3425--3425
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 2057) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 UNIVERSITY OF TORONTO - SCARBOROUGH, TO-
  []
 
-[127] [128]
-Underfull \hbox (badness 10000) in paragraph at lines 3425--3425
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[129]
-Underfull \hbox (badness 10000) in paragraph at lines 3454--3454
-[]\TU/lmr/bx/n/10 FRANCIS TROMBINI DE
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 3815) in paragraph at lines 3454--3454
-[]\TU/lmr/bx/n/10 RAFAELLA FAGUNDES XA-
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[126
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 4229) in paragraph at lines 3454--3454
-[]\TU/lmr/bx/n/10 RONALDO APARECIDO DA
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+[127]
+Underfull \hbox (badness 1067) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Antonio Guillermo Jose Balbin Villa-
+ []
+
+[128] [129]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3454--3454
-[]\TU/lmr/bx/n/10 FRANCIS TROMBINI DE
+Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
  []
 
 
-Underfull \hbox (badness 3815) in paragraph at lines 3454--3454
-[]\TU/lmr/bx/n/10 RAFAELLA FAGUNDES XA-
+Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
  []
 
 
-Underfull \hbox (badness 4229) in paragraph at lines 3454--3454
-[]\TU/lmr/bx/n/10 RONALDO APARECIDO DA
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[130] [131]
-Underfull \hbox (badness 10000) in paragraph at lines 3495--3495
-[]\TU/lmr/bx/n/10 Ano
+[130]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 3495--3495
-\TU/lmr/bx/n/10 (iní-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3495--3495
-[]\TU/lmr/bx/n/10 Ano
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3495--3495
-[]\TU/lmr/bx/n/10 Ano
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3495--3495
-\TU/lmr/bx/n/10 (iní-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3495--3495
-[]\TU/lmr/bx/n/10 Ano
+[131]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 [132]
-Underfull \hbox (badness 2245) in paragraph at lines 3518--3518
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 1292) in paragraph at lines 3894--3894
+[]\TU/lmr/bx/n/10 Fernanda Grazielle Da Silva Azevedo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[133]
+Underfull \hbox (badness 4518) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 CENTRO UNIVERSITÁRIO FUNDAÇÃO SANTO AN-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[134] [135]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[136]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[137]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[138]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+[139]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[140]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[141]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+[142]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
+ []
+
+[143]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[144]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 2057) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 UNIVERSITY OF TORONTO - SCARBOROUGH, TO-
+ []
+
+[145] [146]
+Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[147]
+Underfull \hbox (badness 10000) in paragraph at lines 3923--3923
+[]\TU/lmr/bx/n/10 FRANCIS TROMBINI DE
+ []
+
+
+Underfull \hbox (badness 3815) in paragraph at lines 3923--3923
+[]\TU/lmr/bx/n/10 RAFAELLA FAGUNDES XA-
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 3923--3923
+[]\TU/lmr/bx/n/10 RONALDO APARECIDO DA
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3923--3923
+[]\TU/lmr/bx/n/10 FRANCIS TROMBINI DE
+ []
+
+
+Underfull \hbox (badness 3815) in paragraph at lines 3923--3923
+[]\TU/lmr/bx/n/10 RAFAELLA FAGUNDES XA-
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 3923--3923
+[]\TU/lmr/bx/n/10 RONALDO APARECIDO DA
+ []
+
+[148] [149]
+Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+[]\TU/lmr/bx/n/10 Ano
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+\TU/lmr/bx/n/10 (iní-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+[]\TU/lmr/bx/n/10 Ano
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+[]\TU/lmr/bx/n/10 Ano
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+\TU/lmr/bx/n/10 (iní-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+[]\TU/lmr/bx/n/10 Ano
+ []
+
+[150]
+Underfull \hbox (badness 2245) in paragraph at lines 3989--3989
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 3518--3518
+Underfull \hbox (badness 2245) in paragraph at lines 3989--3989
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
-[133] (./autoavaliacao-2013-2016.aux)
+[151] (./autoavaliacao-2013-2016.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -5402,12 +5733,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 66771 strings out of 468174
- 1444700 string characters out of 5433150
- 2390434 words of memory out of 5000000
- 94851 multiletter control sequences out of 15000+600000
- 631776 words of font info for 79 fonts, out of 8000000 for 9000
+ 66880 strings out of 468174
+ 1449649 string characters out of 5433150
+ 2405253 words of memory out of 5000000
+ 94942 multiletter control sequences out of 15000+600000
+ 633722 words of font info for 93 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 99i,19n,126p,1212b,25987s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,19n,126p,1469b,25987s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on autoavaliacao-2013-2016.pdf (136 pages).
+Output written on autoavaliacao-2013-2016.pdf (154 pages).
