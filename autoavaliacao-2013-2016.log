@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  13 DEC 2026 16:55
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.2.16)  18 DEC 2026 19:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -5090,640 +5090,1818 @@ LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
 
 
 ]
-Overfull \hbox (9.64815pt too wide) in paragraph at lines 3058--3058
+Overfull \hbox (9.64815pt too wide) in paragraph at lines 3059--3059
  []\TU/lmr/bx/n/9 Intervenção 
  []
 
 
-Overfull \hbox (6.01215pt too wide) in paragraph at lines 3058--3058
+Overfull \hbox (6.01215pt too wide) in paragraph at lines 3059--3059
  []\TU/lmr/bx/n/9 Linguagem 
  []
 
 
-Overfull \hbox (9.64815pt too wide) in paragraph at lines 3058--3058
+Overfull \hbox (9.64815pt too wide) in paragraph at lines 3059--3059
  []\TU/lmr/bx/n/9 Intervenção 
  []
 
 
-Overfull \hbox (6.01215pt too wide) in paragraph at lines 3058--3058
+Overfull \hbox (6.01215pt too wide) in paragraph at lines 3059--3059
  []\TU/lmr/bx/n/9 Linguagem 
  []
 
 [111
 
-] [112
+]
+Underfull \hbox (badness 7981) in paragraph at lines 3114--3114
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
 
-] [113]
-Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+[112
+
+]
+Underfull \hbox (badness 7981) in paragraph at lines 3114--3114
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[113] [114] [115]
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^93 (U+0093) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^94 (U+0094) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^93 (U+0093) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^94 (U+0094) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 5189) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 BRAINSTEM AUDITORY EVOKED POTENTIAL IN HIV-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
 []\TU/lmr/m/n/10 AUDIOLOGICAL MANIFESTATIONS IN HIV-POSITIVE
  []
 
 
-Underfull \hbox (badness 1917) in paragraph at lines 3141--3141
+Underfull \hbox (badness 1917) in paragraph at lines 3510--3510
 []\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
  []
 
 
-Underfull \hbox (badness 1264) in paragraph at lines 3141--3141
+Underfull \hbox (badness 1917) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
+ []
+
+
+Underfull \hbox (badness 1917) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
+ []
+
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 1635) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PERCURSOS DO CORPO NA DANÇA E DA DANÇA NO
+ []
+
+
+Underfull \hbox (badness 3128) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 THE RELATIONSHIP BETWEEN MOTOR SKILLS, ADHD
+ []
+
+
+Underfull \hbox (badness 1348) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 AVANÇOS NA INVESTIGAÇÃO DA NEUROPATIA PERIFÉ-
+ []
+
+
+Underfull \hbox (badness 2837) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 IMPROVEMENT OF THE GAIT PERFORMANCE UNDER
+ []
+
+
+Underfull \hbox (badness 1546) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 TIENTS WITH PARKINSON’S DISEASE: A SINGLE‐BLIND,
+ []
+
+
+Underfull \hbox (badness 2735) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 O ACOMPANHAMENTO DO ITINERÁRIO TERAPÊUTICO
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 3510--3510
 []\TU/lmr/m/n/10 THE COMPETITION WITH A CONCURRENT COGNITIVE
  []
 
 
-Underfull \hbox (badness 1314) in paragraph at lines 3141--3141
+Underfull \hbox (badness 1314) in paragraph at lines 3510--3510
 \TU/lmr/m/n/10 TASK AFFECTS POSTUROGRAPHIC MEASURES IN PATI-
  []
 
 
-Underfull \hbox (badness 7981) in paragraph at lines 3141--3141
+Underfull \hbox (badness 1122) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 TIBIALIS ANTERIOR AND VASTUS LATERALIS CONDUC-
+ []
+
+
+Underfull \hbox (badness 2134) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 AND ANKLE EXERCISE INTERVENTION FOR DIABETIC
+ []
+
+
+Underfull \hbox (badness 2134) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 AND ANKLE EXERCISE INTERVENTION FOR DIABETIC
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 COMPARACAO DO IMPACTO DA HOSPITALIZACAO NAS
+ []
+
+
+Underfull \hbox (badness 2717) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 EFFECTS OF MUSCLE STRENGTHENING AND MUSCLE
+ []
+
+
+Underfull \hbox (badness 1502) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 MUSCLE DYNAMICS DURING GAIT OF DIFFERENT DE-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PLANTAR PRESSURE RESULTS OF A COMBINED
+ []
+
+
+Underfull \hbox (badness 7379) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 STRENGTHENING, STRETCHING AND A FUNCTIONAL
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PLANTAR PRESSURE RESULTS OF A COMBINED
+ []
+
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
 []\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
  []
 
 
-Underfull \hbox (badness 5105) in paragraph at lines 3141--3141
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1117) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 TRASSONOGRAFIA: RELATO DE EXPERIENCIA DE UMA
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1661) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 MOTIVAÇÕES E EXPECTATIVAS NA BUSCA DE TRATA-
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1215) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 PIA OCUPACIONAL DAS RESIDÊNCIAS MULTIPROFISSIO-
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1215) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 PIA OCUPACIONAL DAS RESIDÊNCIAS MULTIPROFISSIO-
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1400) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PLANO TERAPÊUTICO FONOAUDIOLÓGICO (PTF) PARA
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3510--3510
 \TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
 []\TU/lmr/m/n/10 REFERRED SPEECH-LANGUAGE AND HEARING COM-
  []
 
 
-Underfull \hbox (badness 3148) in paragraph at lines 3141--3141
+Underfull \hbox (badness 3148) in paragraph at lines 3510--3510
 \TU/lmr/m/n/10 PLAINTS IN THE WESTERN REGION OF SÃO PAULO,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
+Underfull \hbox (badness 1102) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 SPEECH LANGUAGE THERAPY FOR CANCER PATIENTS
+ []
+
+
+Underfull \hbox (badness 1062) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 TESTE N-BACK AUDITIVO E LINGUAGEM NO TRAUMA-
+ []
+
+Missing character: There is no ^^93 (U+0093) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^94 (U+0094) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 3668) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PARECERISTA DE MATERIAL DIDÁTICO DENOMINADO
+ []
+
+
+Underfull \hbox (badness 5189) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 BRAINSTEM AUDITORY EVOKED POTENTIAL IN HIV-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
 []\TU/lmr/m/n/10 AUDIOLOGICAL MANIFESTATIONS IN HIV-POSITIVE
- []
-
-
-Underfull \hbox (badness 1917) in paragraph at lines 3141--3141
-[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
- []
-
-
-Underfull \hbox (badness 1264) in paragraph at lines 3141--3141
-[]\TU/lmr/m/n/10 THE COMPETITION WITH A CONCURRENT COGNITIVE
- []
-
-
-Underfull \hbox (badness 1314) in paragraph at lines 3141--3141
-\TU/lmr/m/n/10 TASK AFFECTS POSTUROGRAPHIC MEASURES IN PATI-
- []
-
-
-Underfull \hbox (badness 7981) in paragraph at lines 3141--3141
-[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
- []
-
-[114]
-Underfull \hbox (badness 5105) in paragraph at lines 3141--3141
-\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
-[]\TU/lmr/m/n/10 REFERRED SPEECH-LANGUAGE AND HEARING COM-
- []
-
-
-Underfull \hbox (badness 3148) in paragraph at lines 3141--3141
-\TU/lmr/m/n/10 PLAINTS IN THE WESTERN REGION OF SÃO PAULO,
- []
-
-[115]
-Underfull \hbox (badness 5985) in paragraph at lines 3170--3170
-[]\TU/lmr/m/n/10 BRAZILIAN PORTUGUESE ADAPTATION OF DYSLEXIA
- []
-
-
-Underfull \hbox (badness 5105) in paragraph at lines 3170--3170
-\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
- []
-
-
-Underfull \hbox (badness 3701) in paragraph at lines 3170--3170
-[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
- []
-
-
-Underfull \hbox (badness 5985) in paragraph at lines 3170--3170
-[]\TU/lmr/m/n/10 BRAZILIAN PORTUGUESE ADAPTATION OF DYSLEXIA
- []
-
-
-Underfull \hbox (badness 5105) in paragraph at lines 3170--3170
-\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
- []
-
-
-Underfull \hbox (badness 3701) in paragraph at lines 3170--3170
-[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
  []
 
 [116]
-Underfull \hbox (badness 1924) in paragraph at lines 3195--3195
-[]\TU/lmr/m/n/10 ASSESSMENT OF GAIT DEVIATION ON THE BABINSKI-
+Underfull \hbox (badness 1917) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
  []
 
 
-Underfull \hbox (badness 1924) in paragraph at lines 3195--3195
-[]\TU/lmr/m/n/10 ASSESSMENT OF GAIT DEVIATION ON THE BABINSKI-
+Underfull \hbox (badness 1917) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
+ []
+
+
+Underfull \hbox (badness 1917) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 ESTUDO DA FUNÇÃO AUDITIVA EM INDIVÍDUOS COM
  []
 
 [117] [118]
-Underfull \hbox (badness 1817) in paragraph at lines 3246--3246
-[]\TU/lmr/m/n/10 TINNITUS IS ASSOCIATED WITH REDUCED SOUND LE-
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+[119] [120] [121]
+Underfull \hbox (badness 1635) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PERCURSOS DO CORPO NA DANÇA E DA DANÇA NO
  []
 
 
-Underfull \hbox (badness 5105) in paragraph at lines 3246--3246
+Underfull \hbox (badness 3128) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 THE RELATIONSHIP BETWEEN MOTOR SKILLS, ADHD
+ []
+
+[122] [123]
+Underfull \hbox (badness 1348) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 AVANÇOS NA INVESTIGAÇÃO DA NEUROPATIA PERIFÉ-
+ []
+
+[124] [125]
+Underfull \hbox (badness 2837) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 IMPROVEMENT OF THE GAIT PERFORMANCE UNDER
+ []
+
+
+Underfull \hbox (badness 1546) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 TIENTS WITH PARKINSON’S DISEASE: A SINGLE‐BLIND,
+ []
+
+[126]
+Underfull \hbox (badness 2735) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 O ACOMPANHAMENTO DO ITINERÁRIO TERAPÊUTICO
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 THE COMPETITION WITH A CONCURRENT COGNITIVE
+ []
+
+
+Underfull \hbox (badness 1314) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 TASK AFFECTS POSTUROGRAPHIC MEASURES IN PATI-
+ []
+
+
+Underfull \hbox (badness 1122) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 TIBIALIS ANTERIOR AND VASTUS LATERALIS CONDUC-
+ []
+
+[127] [128]
+Underfull \hbox (badness 2134) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 AND ANKLE EXERCISE INTERVENTION FOR DIABETIC
+ []
+
+
+Underfull \hbox (badness 2134) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 AND ANKLE EXERCISE INTERVENTION FOR DIABETIC
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 COMPARACAO DO IMPACTO DA HOSPITALIZACAO NAS
+ []
+
+
+Underfull \hbox (badness 2717) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 EFFECTS OF MUSCLE STRENGTHENING AND MUSCLE
+ []
+
+[129] [130] [131] [132] [133]
+Underfull \hbox (badness 1502) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 MUSCLE DYNAMICS DURING GAIT OF DIFFERENT DE-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PLANTAR PRESSURE RESULTS OF A COMBINED
+ []
+
+
+Underfull \hbox (badness 7379) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 STRENGTHENING, STRETCHING AND A FUNCTIONAL
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PLANTAR PRESSURE RESULTS OF A COMBINED
+ []
+
+Missing character: There is no ^^96 (U+0096) in font [lmroman10-regular]:mappin
+g=tex-text;!
+[134] [135]
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1117) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 TRASSONOGRAFIA: RELATO DE EXPERIENCIA DE UMA
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[136]
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1661) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 MOTIVAÇÕES E EXPECTATIVAS NA BUSCA DE TRATA-
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[137]
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[138]
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1215) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 PIA OCUPACIONAL DAS RESIDÊNCIAS MULTIPROFISSIO-
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1215) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 PIA OCUPACIONAL DAS RESIDÊNCIAS MULTIPROFISSIO-
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[139] [140]
+Underfull \hbox (badness 1400) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PLANO TERAPÊUTICO FONOAUDIOLÓGICO (PTF) PARA
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+[141]
+Underfull \hbox (badness 10000) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 REFERRED SPEECH-LANGUAGE AND HEARING COM-
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 3510--3510
+\TU/lmr/m/n/10 PLAINTS IN THE WESTERN REGION OF SÃO PAULO,
+ []
+
+
+Underfull \hbox (badness 1102) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 SPEECH LANGUAGE THERAPY FOR CANCER PATIENTS
+ []
+
+[142]
+Underfull \hbox (badness 1062) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 TESTE N-BACK AUDITIVO E LINGUAGEM NO TRAUMA-
+ []
+
+[143]
+Missing character: There is no ^^93 (U+0093) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^94 (U+0094) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 3668) in paragraph at lines 3510--3510
+[]\TU/lmr/m/n/10 PARECERISTA DE MATERIAL DIDÁTICO DENOMINADO
+ []
+
+[144] [145]
+Underfull \hbox (badness 7981) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 5985) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 BRAZILIAN PORTUGUESE ADAPTATION OF DYSLEXIA
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3587--3587
 \TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
  []
 
 
-Underfull \hbox (badness 3701) in paragraph at lines 3246--3246
+Underfull \hbox (badness 3668) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 PARECERISTA DE MATERIAL DIDÁTICO DENOMINADO
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3587--3587
 []\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
  []
 
 
-Underfull \hbox (badness 1817) in paragraph at lines 3246--3246
-[]\TU/lmr/m/n/10 TINNITUS IS ASSOCIATED WITH REDUCED SOUND LE-
+Underfull \hbox (badness 7981) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
  []
 
 
-Underfull \hbox (badness 5105) in paragraph at lines 3246--3246
+Underfull \hbox (badness 1231) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+[146]
+Underfull \hbox (badness 5985) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 BRAZILIAN PORTUGUESE ADAPTATION OF DYSLEXIA
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 3587--3587
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+[147] [148]
+Underfull \hbox (badness 3668) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 PARECERISTA DE MATERIAL DIDÁTICO DENOMINADO
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3587--3587
+[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
+ []
+
+[149] [150]
+Underfull \hbox (badness 10000) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 3-D PRESSURE-TIME DISTRIBUTION DURING PELVIC
+ []
+
+
+Underfull \hbox (badness 2556) in paragraph at lines 3661--3661
+\TU/lmr/m/n/10 FLOOR CONTRACTION AND VALSALVA MANEUVER IN
+ []
+
+
+Underfull \hbox (badness 1924) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 ASSESSMENT OF GAIT DEVIATION ON THE BABINSKI-
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INFLUENCE OF GENDER ON THORACOABDOMINAL VO-
+ []
+
+
+Underfull \hbox (badness 3503) in paragraph at lines 3661--3661
+\TU/lmr/m/n/10 QUIET AND DEEP BREATHINGS: A CROSS-SECTIONAL
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INFLUENCE OF GENDER ON THORACOABDOMINAL VO-
+ []
+
+
+Underfull \hbox (badness 3503) in paragraph at lines 3661--3661
+\TU/lmr/m/n/10 QUIET AND DEEP BREATHINGS: A CROSS-SECTIONAL
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 3-D PRESSURE-TIME DISTRIBUTION DURING PELVIC
+ []
+
+
+Underfull \hbox (badness 2556) in paragraph at lines 3661--3661
+\TU/lmr/m/n/10 FLOOR CONTRACTION AND VALSALVA MANEUVER IN
+ []
+
+[151] [152]
+Underfull \hbox (badness 1924) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 ASSESSMENT OF GAIT DEVIATION ON THE BABINSKI-
+ []
+
+[153]
+Underfull \hbox (badness 1043) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INFLUENCE OF GENDER ON THORACOABDOMINAL VO-
+ []
+
+
+Underfull \hbox (badness 3503) in paragraph at lines 3661--3661
+\TU/lmr/m/n/10 QUIET AND DEEP BREATHINGS: A CROSS-SECTIONAL
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INFLUENCE OF GENDER ON THORACOABDOMINAL VO-
+ []
+
+
+Underfull \hbox (badness 3503) in paragraph at lines 3661--3661
+\TU/lmr/m/n/10 QUIET AND DEEP BREATHINGS: A CROSS-SECTIONAL
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3661--3661
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[154] [155] [156]
+Missing character: There is no ^^89 (U+0089) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^95 (U+0095) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^9a (U+009A) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^89 (U+0089) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^95 (U+0095) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^9a (U+009A) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 1742) in paragraph at lines 3736--3736
+[]\TU/lmr/m/n/10 EMISSÕES OTOACÚSTICAS E IMITÂNCIA ACÚSTICA DE
+ []
+
+
+Underfull \hbox (badness 1817) in paragraph at lines 3736--3736
+[]\TU/lmr/m/n/10 TINNITUS IS ASSOCIATED WITH REDUCED SOUND LE-
+ []
+
+Missing character: There is no ^^89 (U+0089) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^95 (U+0095) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^9a (U+009A) in font [lmroman10-regular]:mappin
+g=tex-text;!
+
+Underfull \hbox (badness 5105) in paragraph at lines 3736--3736
 \TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
  []
 
 
-Underfull \hbox (badness 3701) in paragraph at lines 3246--3246
+Underfull \hbox (badness 3701) in paragraph at lines 3736--3736
 []\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
  []
 
-[119] [120]
-Underfull \hbox (badness 1286) in paragraph at lines 3291--3291
+
+Underfull \hbox (badness 1742) in paragraph at lines 3736--3736
+[]\TU/lmr/m/n/10 EMISSÕES OTOACÚSTICAS E IMITÂNCIA ACÚSTICA DE
+ []
+
+
+Underfull \hbox (badness 1817) in paragraph at lines 3736--3736
+[]\TU/lmr/m/n/10 TINNITUS IS ASSOCIATED WITH REDUCED SOUND LE-
+ []
+
+Missing character: There is no ^^89 (U+0089) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^95 (U+0095) in font [lmroman10-regular]:mappin
+g=tex-text;!
+Missing character: There is no ^^9a (U+009A) in font [lmroman10-regular]:mappin
+g=tex-text;!
+[157]
+Underfull \hbox (badness 5105) in paragraph at lines 3736--3736
+\TU/lmr/m/n/10 IN ADULTS WITH HETEROGENEOUS SOCIOECONOMIC
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 3736--3736
+[]\TU/lmr/m/n/10 SEQUENTIAL MOTOR TASK (LURIA’S FIST-EDGE-PALM
+ []
+
+[158] [159]
+Underfull \hbox (badness 7981) in paragraph at lines 3764--3764
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3764--3764
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3764--3764
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3764--3764
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3764--3764
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3764--3764
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[160]
+Underfull \hbox (badness 1112) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 SEMINÁRIO DE PESQUISA ”HEARING PROTECTION FIT-
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 3884--3884
+\TU/lmr/m/n/10 NOSSUPRESSORA NA FORCA MUSCULAR, CAPACIDADE
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 3884--3884
+\TU/lmr/m/n/10 NOSSUPRESSORA NA FORCA MUSCULAR, CAPACIDADE
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 3396) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 PROFESSIONAL EDUCATION, RESEARCH AND SERVICE
+ []
+
+
+Underfull \hbox (badness 3396) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 PROFESSIONAL EDUCATION, RESEARCH AND SERVICE
+ []
+
+[161]
+Underfull \hbox (badness 1112) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 SEMINÁRIO DE PESQUISA ”HEARING PROTECTION FIT-
+ []
+
+[162] [163]
+Underfull \hbox (badness 2293) in paragraph at lines 3884--3884
+\TU/lmr/m/n/10 NOSSUPRESSORA NA FORCA MUSCULAR, CAPACIDADE
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 3884--3884
+\TU/lmr/m/n/10 NOSSUPRESSORA NA FORCA MUSCULAR, CAPACIDADE
+ []
+
+[164]
+Underfull \hbox (badness 7981) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+[165]
+Underfull \hbox (badness 1231) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+[166] [167]
+Underfull \hbox (badness 3396) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 PROFESSIONAL EDUCATION, RESEARCH AND SERVICE
+ []
+
+
+Underfull \hbox (badness 3396) in paragraph at lines 3884--3884
+[]\TU/lmr/m/n/10 PROFESSIONAL EDUCATION, RESEARCH AND SERVICE
+ []
+
+[168]
+Underfull \hbox (badness 1286) in paragraph at lines 3913--3913
 []\TU/lmr/m/n/10 PROCESSAMENTO AUDITIVO (CENTRAL) EM CRIANÇAS
  []
 
 
-Underfull \hbox (badness 1286) in paragraph at lines 3291--3291
+Underfull \hbox (badness 2035) in paragraph at lines 3913--3913
+\TU/lmr/m/n/10 VELOPMENTAL COORDINATION DISORDER: TWO SEPA-
+ []
+
+
+Underfull \hbox (badness 1286) in paragraph at lines 3913--3913
 []\TU/lmr/m/n/10 PROCESSAMENTO AUDITIVO (CENTRAL) EM CRIANÇAS
  []
 
-[121] [122] [123]
+
+Underfull \hbox (badness 2035) in paragraph at lines 3913--3913
+\TU/lmr/m/n/10 VELOPMENTAL COORDINATION DISORDER: TWO SEPA-
+ []
+
+[169]
+Underfull \hbox (badness 7344) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INHIBITORY EFFECT OF THE AUDITORY EFFERENT
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 DIÁLOGOS DE UNA COMUNIDAD DE PRÁC-
+ []
+
+
+Underfull \hbox (badness 5119) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 PROPOSAL FOR PEDIATRIC POPULATION DYSPHONIA
+ []
+
+
+Underfull \hbox (badness 5064) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 PROPOSAL FOR PEDIATRIC POPULATION DYSPHONIC
+ []
+
+
+Underfull \hbox (badness 7344) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INHIBITORY EFFECT OF THE AUDITORY EFFERENT
+ []
+
+[170]
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 DIÁLOGOS DE UNA COMUNIDAD DE PRÁC-
+ []
+
+[171]
+Underfull \hbox (badness 5119) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 PROPOSAL FOR PEDIATRIC POPULATION DYSPHONIA
+ []
+
+
+Underfull \hbox (badness 5064) in paragraph at lines 3960--3960
+[]\TU/lmr/m/n/10 PROPOSAL FOR PEDIATRIC POPULATION DYSPHONIC
+ []
+
+[172]
+Underfull \hbox (badness 1742) in paragraph at lines 3992--3992
+[]\TU/lmr/m/n/10 EMISSÕES OTOACÚSTICAS E IMITÂNCIA ACÚSTICA DE
+ []
+
+
+Underfull \hbox (badness 1742) in paragraph at lines 3992--3992
+[]\TU/lmr/m/n/10 EMISSÕES OTOACÚSTICAS E IMITÂNCIA ACÚSTICA DE
+ []
+
+[173] [174] [175]
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 7981) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 INTERVENÇÃO SOCIAL EM
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 4070--4070
+[]\TU/lmr/m/n/10 EARLY IDENTIFICATION OF LANGUAGE DEFICITS AND
+ []
+
+[176] [177]
 File: site.png Graphic file (type bmp)
 <site.png>
-[124
+[178
 
 ]
 File: observatorio.png Graphic file (type bmp)
 <observatorio.png>
-[125]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[179]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 1067) in paragraph at lines 3894--3894
+Underfull \hbox (badness 1067) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Antonio Guillermo Jose Balbin Villa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+Underfull \hbox (badness 2744) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+Underfull \hbox (badness 2744) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 1292) in paragraph at lines 3894--3894
+Underfull \hbox (badness 1292) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Fernanda Grazielle Da Silva Azevedo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 4518) in paragraph at lines 3894--3894
+Underfull \hbox (badness 4518) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 CENTRO UNIVERSITÁRIO FUNDAÇÃO SANTO AN-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 3894--3894
+Underfull \hbox (badness 2057) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 UNIVERSITY OF TORONTO - SCARBOROUGH, TO-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[126
+[180
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[127]
-Underfull \hbox (badness 1067) in paragraph at lines 3894--3894
+[181]
+Underfull \hbox (badness 1067) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Antonio Guillermo Jose Balbin Villa-
  []
 
-[128] [129]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[182] [183]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+Underfull \hbox (badness 2744) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
  []
 
 
-Underfull \hbox (badness 2744) in paragraph at lines 3894--3894
+Underfull \hbox (badness 2744) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Cibelle Albuquerque De La Higuera
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[130]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[184]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[131]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[185]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[132]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[186]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 1292) in paragraph at lines 3894--3894
+Underfull \hbox (badness 1292) in paragraph at lines 4630--4630
 []\TU/lmr/bx/n/10 Fernanda Grazielle Da Silva Azevedo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[133]
-Underfull \hbox (badness 4518) in paragraph at lines 3894--3894
+[187]
+Underfull \hbox (badness 4518) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 CENTRO UNIVERSITÁRIO FUNDAÇÃO SANTO AN-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[134] [135]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[136]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[137]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[188] [189]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[138]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[190]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[191]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[192]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[139]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[193]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[140]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
-[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
- []
-
-[141]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[194]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+[195]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
+[]\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[142]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[196]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO
  []
 
-[143]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[197]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[144]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[198]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
 
-Underfull \hbox (badness 2057) in paragraph at lines 3894--3894
+Underfull \hbox (badness 2057) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 UNIVERSITY OF TORONTO - SCARBOROUGH, TO-
  []
 
-[145] [146]
-Underfull \hbox (badness 10000) in paragraph at lines 3894--3894
+[199] [200]
+Underfull \hbox (badness 10000) in paragraph at lines 4630--4630
 []\TU/lmr/m/n/10 Co-Autor, Examinador Ex-
  []
 
-[147]
-Underfull \hbox (badness 10000) in paragraph at lines 3923--3923
+[201]
+Underfull \hbox (badness 10000) in paragraph at lines 4659--4659
 []\TU/lmr/bx/n/10 FRANCIS TROMBINI DE
  []
 
 
-Underfull \hbox (badness 3815) in paragraph at lines 3923--3923
+Underfull \hbox (badness 3815) in paragraph at lines 4659--4659
 []\TU/lmr/bx/n/10 RAFAELLA FAGUNDES XA-
  []
 
 
-Underfull \hbox (badness 4229) in paragraph at lines 3923--3923
+Underfull \hbox (badness 4229) in paragraph at lines 4659--4659
 []\TU/lmr/bx/n/10 RONALDO APARECIDO DA
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3923--3923
+Underfull \hbox (badness 10000) in paragraph at lines 4659--4659
 []\TU/lmr/bx/n/10 FRANCIS TROMBINI DE
  []
 
 
-Underfull \hbox (badness 3815) in paragraph at lines 3923--3923
+Underfull \hbox (badness 3815) in paragraph at lines 4659--4659
 []\TU/lmr/bx/n/10 RAFAELLA FAGUNDES XA-
  []
 
 
-Underfull \hbox (badness 4229) in paragraph at lines 3923--3923
+Underfull \hbox (badness 4229) in paragraph at lines 4659--4659
 []\TU/lmr/bx/n/10 RONALDO APARECIDO DA
  []
 
-[148] [149]
-Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+[202] [203]
+Underfull \hbox (badness 10000) in paragraph at lines 4702--4702
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+Underfull \hbox (badness 10000) in paragraph at lines 4702--4702
 \TU/lmr/bx/n/10 (iní-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+Underfull \hbox (badness 10000) in paragraph at lines 4702--4702
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+Underfull \hbox (badness 10000) in paragraph at lines 4702--4702
 []\TU/lmr/bx/n/10 Ano
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+Underfull \hbox (badness 10000) in paragraph at lines 4702--4702
 \TU/lmr/bx/n/10 (iní-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3966--3966
+Underfull \hbox (badness 10000) in paragraph at lines 4702--4702
 []\TU/lmr/bx/n/10 Ano
  []
 
-[150]
-Underfull \hbox (badness 2245) in paragraph at lines 3989--3989
+[204]
+Underfull \hbox (badness 2245) in paragraph at lines 4725--4725
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 3989--3989
+Underfull \hbox (badness 2245) in paragraph at lines 4725--4725
 []\TU/lmr/m/n/10 Associação Brasileira de Pesquisa e Pós-
  []
 
-[151] (./autoavaliacao-2013-2016.aux)
+[205] (./autoavaliacao-2013-2016.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -5733,12 +6911,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 66880 strings out of 468174
- 1449649 string characters out of 5433150
- 2405253 words of memory out of 5000000
- 94942 multiletter control sequences out of 15000+600000
+ 66967 strings out of 468174
+ 1451658 string characters out of 5433150
+ 2405232 words of memory out of 5000000
+ 95029 multiletter control sequences out of 15000+600000
  633722 words of font info for 93 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 99i,19n,126p,1469b,25987s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,19n,126p,1469b,34461s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on autoavaliacao-2013-2016.pdf (154 pages).
+Output written on autoavaliacao-2013-2016.pdf (208 pages).
